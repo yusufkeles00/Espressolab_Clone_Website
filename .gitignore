@@ -1,0 +1,15 @@
+node_modules
+.nuxt
+.output
+.data
+dist
+*.log
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Gizli bilgiler repoya girmez
+.env
+.env.*
+!.env.example
