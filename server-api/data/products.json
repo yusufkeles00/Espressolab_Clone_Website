@@ -1,0 +1,6170 @@
+[
+  {
+    "id": "p001",
+    "slug": "kolombiya-huila-pitalito-250-g",
+    "name": "Kolombiya Huila Pitalito 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 520,
+    "oldPrice": 650,
+    "images": [
+      "/images/products/kolombiya-huila-pitalito-250-g.webp",
+      "/images/products/kolombiya-huila-pitalito-250-g-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 4,
+    "rating": 3.8,
+    "reviewCount": 3,
+    "salesCount": 40,
+    "createdAt": "2026-12-15T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda karamel, kırmızı elma, kakao notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Pitalito üretici birliği"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.700 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "karamel, kırmızı elma, kakao"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Kolombiya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p002",
+    "slug": "kolombiya-huila-pitalito-1-kg",
+    "name": "Kolombiya Huila Pitalito 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1770,
+    "oldPrice": 2210,
+    "images": [
+      "/images/products/kolombiya-huila-pitalito-1-kg.webp",
+      "/images/products/kolombiya-huila-pitalito-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 33,
+    "rating": 4.5,
+    "reviewCount": 34,
+    "salesCount": 407,
+    "createdAt": "2026-10-23T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda karamel, kırmızı elma, kakao notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Pitalito üretici birliği"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.700 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "karamel, kırmızı elma, kakao"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Kolombiya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p003",
+    "slug": "etiyopya-yirgacheffe-kochere-250-g",
+    "name": "Etiyopya Yirgacheffe Kochere 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 590,
+    "oldPrice": null,
+    "images": [
+      "/images/products/etiyopya-yirgacheffe-kochere-250-g.webp",
+      "/images/products/etiyopya-yirgacheffe-kochere-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 62,
+    "rating": 4,
+    "reviewCount": 65,
+    "salesCount": 774,
+    "createdAt": "2026-08-31T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda yasemin, bergamot, limon notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Kochere yıkama istasyonu"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "2.000 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "yasemin, bergamot, limon"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Etiyopya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p004",
+    "slug": "etiyopya-yirgacheffe-kochere-1-kg",
+    "name": "Etiyopya Yirgacheffe Kochere 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 2010,
+    "oldPrice": null,
+    "images": [
+      "/images/products/etiyopya-yirgacheffe-kochere-1-kg.webp",
+      "/images/products/etiyopya-yirgacheffe-kochere-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 31,
+    "rating": 4.7,
+    "reviewCount": 96,
+    "salesCount": 181,
+    "createdAt": "2026-07-09T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda yasemin, bergamot, limon notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Kochere yıkama istasyonu"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "2.000 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "yasemin, bergamot, limon"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Etiyopya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p005",
+    "slug": "kenya-nyeri-gatomboya-250-g",
+    "name": "Kenya Nyeri Gatomboya 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 640,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kenya-nyeri-gatomboya-250-g.webp",
+      "/images/products/kenya-nyeri-gatomboya-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 60,
+    "rating": 4.2,
+    "reviewCount": 127,
+    "salesCount": 548,
+    "createdAt": "2026-05-17T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda frenk üzümü, greyfurt, esmer şeker notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Barichu kooperatifi"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.800 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Çift yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "frenk üzümü, greyfurt, esmer şeker"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Açık"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Kenya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p006",
+    "slug": "kenya-nyeri-gatomboya-1-kg",
+    "name": "Kenya Nyeri Gatomboya 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 2180,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kenya-nyeri-gatomboya-1-kg.webp",
+      "/images/products/kenya-nyeri-gatomboya-1-kg-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 29,
+    "rating": 4.9,
+    "reviewCount": 18,
+    "salesCount": 915,
+    "createdAt": "2026-03-25T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda frenk üzümü, greyfurt, esmer şeker notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Barichu kooperatifi"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.800 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Çift yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "frenk üzümü, greyfurt, esmer şeker"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Açık"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Kenya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p007",
+    "slug": "guatemala-antigua-pastores-250-g",
+    "name": "Guatemala Antigua Pastores 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 550,
+    "oldPrice": 690,
+    "images": [
+      "/images/products/guatemala-antigua-pastores-250-g.webp",
+      "/images/products/guatemala-antigua-pastores-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 58,
+    "rating": 4.4,
+    "reviewCount": 49,
+    "salesCount": 322,
+    "createdAt": "2026-01-31T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda bitter çikolata, portakal, badem notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Pastores çiftlikleri"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.600 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "bitter çikolata, portakal, badem"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Guatemala kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p008",
+    "slug": "guatemala-antigua-pastores-1-kg",
+    "name": "Guatemala Antigua Pastores 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1870,
+    "oldPrice": 2340,
+    "images": [
+      "/images/products/guatemala-antigua-pastores-1-kg.webp",
+      "/images/products/guatemala-antigua-pastores-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 27,
+    "rating": 3.9,
+    "reviewCount": 80,
+    "salesCount": 689,
+    "createdAt": "2025-12-09T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda bitter çikolata, portakal, badem notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Pastores çiftlikleri"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.600 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "bitter çikolata, portakal, badem"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Guatemala kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p009",
+    "slug": "brezilya-cerrado-mineiro-250-g",
+    "name": "Brezilya Cerrado Mineiro 250 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 460,
+    "oldPrice": null,
+    "images": [
+      "/images/products/brezilya-cerrado-mineiro-250-g.webp",
+      "/images/products/brezilya-cerrado-mineiro-250-g-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 56,
+    "rating": 4.6,
+    "reviewCount": 111,
+    "salesCount": 96,
+    "createdAt": "2026-11-21T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda fındık, sütlü çikolata, yer fıstığı notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Cerrado üretici birliği"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.100 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Doğal"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "fındık, sütlü çikolata, yer fıstığı"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Brezilya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p010",
+    "slug": "brezilya-cerrado-mineiro-1-kg",
+    "name": "Brezilya Cerrado Mineiro 1 kg",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1560,
+    "oldPrice": null,
+    "images": [
+      "/images/products/brezilya-cerrado-mineiro-1-kg.webp",
+      "/images/products/brezilya-cerrado-mineiro-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 25,
+    "rating": 4.1,
+    "reviewCount": 142,
+    "salesCount": 463,
+    "createdAt": "2026-09-29T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda fındık, sütlü çikolata, yer fıstığı notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Cerrado üretici birliği"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.100 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Doğal"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "fındık, sütlü çikolata, yer fıstığı"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Brezilya kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p011",
+    "slug": "kosta-rika-tarrazu-250-g",
+    "name": "Kosta Rika Tarrazu 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 610,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kosta-rika-tarrazu-250-g.webp",
+      "/images/products/kosta-rika-tarrazu-250-g-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 54,
+    "rating": 4.8,
+    "reviewCount": 33,
+    "salesCount": 830,
+    "createdAt": "2026-08-07T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda bal, kayısı, turunçgil notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Dota Vadisi"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.750 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Bal işlem"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "bal, kayısı, turunçgil"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Kosta Rika kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p012",
+    "slug": "kosta-rika-tarrazu-1-kg",
+    "name": "Kosta Rika Tarrazu 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 2070,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kosta-rika-tarrazu-1-kg.webp",
+      "/images/products/kosta-rika-tarrazu-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 4.3,
+    "reviewCount": 64,
+    "salesCount": 237,
+    "createdAt": "2026-06-15T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda bal, kayısı, turunçgil notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Dota Vadisi"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.750 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Bal işlem"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "bal, kayısı, turunçgil"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Kosta Rika kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p013",
+    "slug": "honduras-marcala-250-g",
+    "name": "Honduras Marcala 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 490,
+    "oldPrice": 610,
+    "images": [
+      "/images/products/honduras-marcala-250-g.webp",
+      "/images/products/honduras-marcala-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 52,
+    "rating": 3.8,
+    "reviewCount": 95,
+    "salesCount": 604,
+    "createdAt": "2026-04-23T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda karamel, vişne, ceviz notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Marcala kooperatifi"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.500 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "karamel, vişne, ceviz"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Açık"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Honduras kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p014",
+    "slug": "honduras-marcala-1-kg",
+    "name": "Honduras Marcala 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1670,
+    "oldPrice": 2090,
+    "images": [
+      "/images/products/honduras-marcala-1-kg.webp",
+      "/images/products/honduras-marcala-1-kg-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 21,
+    "rating": 4.5,
+    "reviewCount": 126,
+    "salesCount": 971,
+    "createdAt": "2026-03-01T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda karamel, vişne, ceviz notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Marcala kooperatifi"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.500 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "karamel, vişne, ceviz"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Açık"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Honduras kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p015",
+    "slug": "ruanda-nyamasheke-250-g",
+    "name": "Ruanda Nyamasheke 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 600,
+    "oldPrice": null,
+    "images": [
+      "/images/products/ruanda-nyamasheke-250-g.webp",
+      "/images/products/ruanda-nyamasheke-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 50,
+    "rating": 4,
+    "reviewCount": 17,
+    "salesCount": 378,
+    "createdAt": "2026-01-07T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda kırmızı meyve, siyah çay, bal notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Kivu Gölü istasyonu"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.850 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "kırmızı meyve, siyah çay, bal"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Ruanda kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p016",
+    "slug": "ruanda-nyamasheke-1-kg",
+    "name": "Ruanda Nyamasheke 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 2040,
+    "oldPrice": null,
+    "images": [
+      "/images/products/ruanda-nyamasheke-1-kg.webp",
+      "/images/products/ruanda-nyamasheke-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 19,
+    "rating": 4.7,
+    "reviewCount": 48,
+    "salesCount": 745,
+    "createdAt": "2025-11-15T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda kırmızı meyve, siyah çay, bal notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Kivu Gölü istasyonu"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.850 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "kırmızı meyve, siyah çay, bal"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Ruanda kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p017",
+    "slug": "endonezya-sumatra-mandheling-250-g",
+    "name": "Endonezya Sumatra Mandheling 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 540,
+    "oldPrice": null,
+    "images": [
+      "/images/products/endonezya-sumatra-mandheling-250-g.webp",
+      "/images/products/endonezya-sumatra-mandheling-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 48,
+    "rating": 4.2,
+    "reviewCount": 79,
+    "salesCount": 152,
+    "createdAt": "2026-10-28T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda baharat, bitter kakao, sedir notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Lintong üreticileri"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.400 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Islak soyma"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "baharat, bitter kakao, sedir"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Sumatra kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p018",
+    "slug": "endonezya-sumatra-mandheling-1-kg",
+    "name": "Endonezya Sumatra Mandheling 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1840,
+    "oldPrice": null,
+    "images": [
+      "/images/products/endonezya-sumatra-mandheling-1-kg.webp",
+      "/images/products/endonezya-sumatra-mandheling-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 17,
+    "rating": 4.9,
+    "reviewCount": 110,
+    "salesCount": 519,
+    "createdAt": "2026-09-05T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda baharat, bitter kakao, sedir notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Lintong üreticileri"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.400 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Islak soyma"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "baharat, bitter kakao, sedir"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Sumatra kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p019",
+    "slug": "peru-cajamarca-organik-250-g",
+    "name": "Peru Cajamarca Organik 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 530,
+    "oldPrice": 660,
+    "images": [
+      "/images/products/peru-cajamarca-organik-250-g.webp",
+      "/images/products/peru-cajamarca-organik-250-g-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 46,
+    "rating": 4.4,
+    "reviewCount": 141,
+    "salesCount": 886,
+    "createdAt": "2026-07-14T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda pekmez, kırmızı üzüm, fındık notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "San Ignacio birliği"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.650 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "pekmez, kırmızı üzüm, fındık"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Peru kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p020",
+    "slug": "peru-cajamarca-organik-1-kg",
+    "name": "Peru Cajamarca Organik 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1800,
+    "oldPrice": 2250,
+    "images": [
+      "/images/products/peru-cajamarca-organik-1-kg.webp",
+      "/images/products/peru-cajamarca-organik-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 15,
+    "rating": 3.9,
+    "reviewCount": 32,
+    "salesCount": 293,
+    "createdAt": "2026-05-22T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda pekmez, kırmızı üzüm, fındık notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "San Ignacio birliği"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.650 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Yıkanmış"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "pekmez, kırmızı üzüm, fındık"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Peru kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p021",
+    "slug": "espresso-harmani-no-1-250-g",
+    "name": "Espresso Harmanı No.1 250 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 480,
+    "oldPrice": null,
+    "images": [
+      "/images/products/espresso-harmani-no-1-250-g.webp",
+      "/images/products/espresso-harmani-no-1-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 44,
+    "rating": 4.6,
+    "reviewCount": 63,
+    "salesCount": 660,
+    "createdAt": "2026-03-30T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda kakao, karamel, kırmızı meyve notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Brezilya, Kolombiya, Etiyopya"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.100-2.000 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Karışık"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "kakao, karamel, kırmızı meyve"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Açık"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Espresso kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p022",
+    "slug": "espresso-harmani-no-1-1-kg",
+    "name": "Espresso Harmanı No.1 1 kg",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1630,
+    "oldPrice": null,
+    "images": [
+      "/images/products/espresso-harmani-no-1-1-kg.webp",
+      "/images/products/espresso-harmani-no-1-1-kg-2.webp"
+    ],
+    "badges": [],
+    "stock": 13,
+    "rating": 4.1,
+    "reviewCount": 94,
+    "salesCount": 67,
+    "createdAt": "2026-02-05T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda kakao, karamel, kırmızı meyve notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Brezilya, Kolombiya, Etiyopya"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.100-2.000 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Karışık"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "kakao, karamel, kırmızı meyve"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Açık"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Espresso kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p023",
+    "slug": "kafeinsiz-kolombiya-250-g",
+    "name": "Kafeinsiz Kolombiya 250 g",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 570,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kafeinsiz-kolombiya-250-g.webp",
+      "/images/products/kafeinsiz-kolombiya-250-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 42,
+    "rating": 4.8,
+    "reviewCount": 125,
+    "salesCount": 434,
+    "createdAt": "2025-12-14T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda karamel, süt çikolatası, elma notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Popayan üreticileri"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.700 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Şeker kamışı ile kafeinsiz"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "karamel, süt çikolatası, elma"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "250 g"
+      }
+    ],
+    "story": "Kafeinsiz kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p024",
+    "slug": "kafeinsiz-kolombiya-1-kg",
+    "name": "Kafeinsiz Kolombiya 1 kg",
+    "brandSlug": "lab-secki",
+    "brandName": "Lab Seçki",
+    "categorySlug": "cekirdek-kahve",
+    "parentSlug": "kahve",
+    "price": 1940,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kafeinsiz-kolombiya-1-kg.webp",
+      "/images/products/kafeinsiz-kolombiya-1-kg-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 11,
+    "rating": 4.3,
+    "reviewCount": 16,
+    "salesCount": 801,
+    "createdAt": "2026-11-26T00:00:00.000Z",
+    "variants": {
+      "label": "Öğütme Tipi",
+      "options": [
+        {
+          "id": "cekirdek",
+          "label": "Çekirdek",
+          "icon": "beans"
+        },
+        {
+          "id": "chemex",
+          "label": "Chemex",
+          "icon": "chemex"
+        },
+        {
+          "id": "v60",
+          "label": "V60",
+          "icon": "v60"
+        },
+        {
+          "id": "moka-pot",
+          "label": "Moka Pot",
+          "icon": "moka"
+        },
+        {
+          "id": "aeropress",
+          "label": "Aeropress",
+          "icon": "aeropress"
+        },
+        {
+          "id": "filtre-kahve-makinesi",
+          "label": "Filtre Kahve Makinesi",
+          "icon": "filter-machine"
+        },
+        {
+          "id": "espresso",
+          "label": "Espresso",
+          "icon": "espresso"
+        },
+        {
+          "id": "french-press",
+          "label": "French Press",
+          "icon": "french-press"
+        }
+      ]
+    },
+    "description": "Fincanda karamel, süt çikolatası, elma notaları taşıyan, sipariş haftasında kavrulan çekirdek kahve.",
+    "details": [
+      {
+        "label": "Üretici",
+        "value": "Popayan üreticileri"
+      },
+      {
+        "label": "Yetiştirme Rakımı",
+        "value": "1.700 m"
+      },
+      {
+        "label": "İşleme Yöntemi",
+        "value": "Şeker kamışı ile kafeinsiz"
+      },
+      {
+        "label": "Tadım Notları",
+        "value": "karamel, süt çikolatası, elma"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Net Ağırlık",
+        "value": "1 kg"
+      }
+    ],
+    "story": "Kafeinsiz kahvesini ilk kez deniyorsan 1:16 oranıyla başla: 15 g kahve, 240 g su, 93 °C. Tadı ekşi gelirse öğütümü bir kademe incelt, acı gelirse kalınlaştır."
+  },
+  {
+    "id": "p025",
+    "slug": "pratik-filtre-kahve-kolombiya-5-li",
+    "name": "Pratik Filtre Kahve Kolombiya 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-kolombiya-5-li.webp",
+      "/images/products/pratik-filtre-kahve-kolombiya-5-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 40,
+    "rating": 3.8,
+    "reviewCount": 47,
+    "salesCount": 208,
+    "createdAt": "2026-10-04T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p026",
+    "slug": "pratik-filtre-kahve-kenya-5-li",
+    "name": "Pratik Filtre Kahve Kenya 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": 340,
+    "images": [
+      "/images/products/pratik-filtre-kahve-kenya-5-li.webp",
+      "/images/products/pratik-filtre-kahve-kenya-5-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 9,
+    "rating": 4.5,
+    "reviewCount": 78,
+    "salesCount": 575,
+    "createdAt": "2026-08-12T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p027",
+    "slug": "pratik-filtre-kahve-etiyopya-5-li",
+    "name": "Pratik Filtre Kahve Etiyopya 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-etiyopya-5-li.webp",
+      "/images/products/pratik-filtre-kahve-etiyopya-5-li-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 38,
+    "rating": 4,
+    "reviewCount": 109,
+    "salesCount": 942,
+    "createdAt": "2026-06-20T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p028",
+    "slug": "pratik-filtre-kahve-guatemala-5-li",
+    "name": "Pratik Filtre Kahve Guatemala 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-guatemala-5-li.webp",
+      "/images/products/pratik-filtre-kahve-guatemala-5-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 7,
+    "rating": 4.7,
+    "reviewCount": 140,
+    "salesCount": 349,
+    "createdAt": "2026-04-28T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p029",
+    "slug": "pratik-filtre-kahve-brezilya-5-li",
+    "name": "Pratik Filtre Kahve Brezilya 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-brezilya-5-li.webp",
+      "/images/products/pratik-filtre-kahve-brezilya-5-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 4.2,
+    "reviewCount": 31,
+    "salesCount": 716,
+    "createdAt": "2026-03-06T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p030",
+    "slug": "pratik-filtre-kahve-kafeinsiz-5-li",
+    "name": "Pratik Filtre Kahve Kafeinsiz 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-kafeinsiz-5-li.webp",
+      "/images/products/pratik-filtre-kahve-kafeinsiz-5-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 5,
+    "rating": 4.9,
+    "reviewCount": 62,
+    "salesCount": 123,
+    "createdAt": "2026-01-12T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p031",
+    "slug": "pratik-filtre-kahve-vanilya-aromali-5-li",
+    "name": "Pratik Filtre Kahve Vanilya Aromalı 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-vanilya-aromali-5-li.webp",
+      "/images/products/pratik-filtre-kahve-vanilya-aromali-5-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 34,
+    "rating": 4.4,
+    "reviewCount": 93,
+    "salesCount": 490,
+    "createdAt": "2025-11-20T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p032",
+    "slug": "pratik-filtre-kahve-karisik-tadim-seti-5-li",
+    "name": "Pratik Filtre Kahve Karışık Tadım Seti 5'li",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "pratik-filtre-kahve",
+    "parentSlug": "kahve",
+    "price": 360,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pratik-filtre-kahve-karisik-tadim-seti-5-li.webp",
+      "/images/products/pratik-filtre-kahve-karisik-tadim-seti-5-li-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 63,
+    "rating": 3.9,
+    "reviewCount": 124,
+    "salesCount": 857,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "variants": null,
+    "description": "Bardağın kenarına asılan, tek kullanımlık filtre kahve. Sadece sıcak su yeterli.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "5 adet askılı filtre"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "11 g"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "2-3 dakika"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "12 ay"
+      }
+    ],
+    "story": "Suyu üç seferde dök. İlk dökümde kahveyi yalnızca ıslat ve 30 saniye bekle; gaz çıkışı bittiğinde aroma daha dengeli olur."
+  },
+  {
+    "id": "p033",
+    "slug": "turk-kahvesi-200-g",
+    "name": "Türk Kahvesi 200 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "turk-kahvesi",
+    "parentSlug": "kahve",
+    "price": 330,
+    "oldPrice": null,
+    "images": [
+      "/images/products/turk-kahvesi-200-g.webp",
+      "/images/products/turk-kahvesi-200-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 32,
+    "rating": 4.6,
+    "reviewCount": 15,
+    "salesCount": 264,
+    "createdAt": "2026-09-10T00:00:00.000Z",
+    "variants": null,
+    "description": "Cezve için pudra inceliğinde öğütülmüş, metal kutuda taze kalan kahve.",
+    "details": [
+      {
+        "label": "Öğütüm",
+        "value": "Pudra inceliği"
+      },
+      {
+        "label": "Ambalaj",
+        "value": "Kilitli metal kutu"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Klasik"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "Fincan başı 7 g"
+      }
+    ],
+    "story": "Soğuk suyla başla, kısık ateşte üç-dört dakikada yavaşça kabart. Köpüğü fincanlara paylaştırıp kalan kahveyi bir kez daha ısıt."
+  },
+  {
+    "id": "p034",
+    "slug": "orta-kavrulmus-turk-kahvesi-100-g",
+    "name": "Orta Kavrulmuş Türk Kahvesi 100 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "turk-kahvesi",
+    "parentSlug": "kahve",
+    "price": 180,
+    "oldPrice": null,
+    "images": [
+      "/images/products/orta-kavrulmus-turk-kahvesi-100-g.webp",
+      "/images/products/orta-kavrulmus-turk-kahvesi-100-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 61,
+    "rating": 4.1,
+    "reviewCount": 46,
+    "salesCount": 631,
+    "createdAt": "2026-07-19T00:00:00.000Z",
+    "variants": null,
+    "description": "Cezve için pudra inceliğinde öğütülmüş, metal kutuda taze kalan kahve.",
+    "details": [
+      {
+        "label": "Öğütüm",
+        "value": "Pudra inceliği"
+      },
+      {
+        "label": "Ambalaj",
+        "value": "Kilitli metal kutu"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Orta"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "Fincan başı 7 g"
+      }
+    ],
+    "story": "Soğuk suyla başla, kısık ateşte üç-dört dakikada yavaşça kabart. Köpüğü fincanlara paylaştırıp kalan kahveyi bir kez daha ısıt."
+  },
+  {
+    "id": "p035",
+    "slug": "cok-kavrulmus-turk-kahvesi-100-g",
+    "name": "Çok Kavrulmuş Türk Kahvesi 100 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "turk-kahvesi",
+    "parentSlug": "kahve",
+    "price": 180,
+    "oldPrice": null,
+    "images": [
+      "/images/products/cok-kavrulmus-turk-kahvesi-100-g.webp",
+      "/images/products/cok-kavrulmus-turk-kahvesi-100-g-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 30,
+    "rating": 4.8,
+    "reviewCount": 77,
+    "salesCount": 998,
+    "createdAt": "2026-05-27T00:00:00.000Z",
+    "variants": null,
+    "description": "Cezve için pudra inceliğinde öğütülmüş, metal kutuda taze kalan kahve.",
+    "details": [
+      {
+        "label": "Öğütüm",
+        "value": "Pudra inceliği"
+      },
+      {
+        "label": "Ambalaj",
+        "value": "Kilitli metal kutu"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Çok"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "Fincan başı 7 g"
+      }
+    ],
+    "story": "Soğuk suyla başla, kısık ateşte üç-dört dakikada yavaşça kabart. Köpüğü fincanlara paylaştırıp kalan kahveyi bir kez daha ısıt."
+  },
+  {
+    "id": "p036",
+    "slug": "damla-sakizli-turk-kahvesi-200-g",
+    "name": "Damla Sakızlı Türk Kahvesi 200 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "turk-kahvesi",
+    "parentSlug": "kahve",
+    "price": 370,
+    "oldPrice": null,
+    "images": [
+      "/images/products/damla-sakizli-turk-kahvesi-200-g.webp",
+      "/images/products/damla-sakizli-turk-kahvesi-200-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 59,
+    "rating": 4.3,
+    "reviewCount": 108,
+    "salesCount": 405,
+    "createdAt": "2026-04-04T00:00:00.000Z",
+    "variants": null,
+    "description": "Cezve için pudra inceliğinde öğütülmüş, metal kutuda taze kalan kahve.",
+    "details": [
+      {
+        "label": "Öğütüm",
+        "value": "Pudra inceliği"
+      },
+      {
+        "label": "Ambalaj",
+        "value": "Kilitli metal kutu"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Damla sakızı"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "Fincan başı 7 g"
+      }
+    ],
+    "story": "Soğuk suyla başla, kısık ateşte üç-dört dakikada yavaşça kabart. Köpüğü fincanlara paylaştırıp kalan kahveyi bir kez daha ısıt."
+  },
+  {
+    "id": "p037",
+    "slug": "menengic-kahvesi-200-g",
+    "name": "Menengiç Kahvesi 200 g",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "turk-kahvesi",
+    "parentSlug": "kahve",
+    "price": 310,
+    "oldPrice": null,
+    "images": [
+      "/images/products/menengic-kahvesi-200-g.webp",
+      "/images/products/menengic-kahvesi-200-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 28,
+    "rating": 3.8,
+    "reviewCount": 139,
+    "salesCount": 772,
+    "createdAt": "2026-02-10T00:00:00.000Z",
+    "variants": null,
+    "description": "Cezve için pudra inceliğinde öğütülmüş, metal kutuda taze kalan kahve.",
+    "details": [
+      {
+        "label": "Öğütüm",
+        "value": "Pudra inceliği"
+      },
+      {
+        "label": "Ambalaj",
+        "value": "Kilitli metal kutu"
+      },
+      {
+        "label": "Kavrulma Derecesi",
+        "value": "Menengiç"
+      },
+      {
+        "label": "Porsiyon",
+        "value": "Fincan başı 7 g"
+      }
+    ],
+    "story": "Soğuk suyla başla, kısık ateşte üç-dört dakikada yavaşça kabart. Köpüğü fincanlara paylaştırıp kalan kahveyi bir kez daha ısıt."
+  },
+  {
+    "id": "p038",
+    "slug": "kapsul-kahve-ristretto-10-lu",
+    "name": "Kapsül Kahve Ristretto 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-ristretto-10-lu.webp",
+      "/images/products/kapsul-kahve-ristretto-10-lu-2.webp"
+    ],
+    "badges": [],
+    "stock": 57,
+    "rating": 4.5,
+    "reviewCount": 30,
+    "salesCount": 179,
+    "createdAt": "2025-12-19T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "11 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p039",
+    "slug": "kapsul-kahve-espresso-10-lu",
+    "name": "Kapsül Kahve Espresso 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-espresso-10-lu.webp",
+      "/images/products/kapsul-kahve-espresso-10-lu-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 26,
+    "rating": 4,
+    "reviewCount": 61,
+    "salesCount": 546,
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "9 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p040",
+    "slug": "kapsul-kahve-lungo-10-lu",
+    "name": "Kapsül Kahve Lungo 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": 260,
+    "images": [
+      "/images/products/kapsul-kahve-lungo-10-lu.webp",
+      "/images/products/kapsul-kahve-lungo-10-lu-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 55,
+    "rating": 4.7,
+    "reviewCount": 92,
+    "salesCount": 913,
+    "createdAt": "2026-10-09T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "6 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p041",
+    "slug": "kapsul-kahve-kolombiya-10-lu",
+    "name": "Kapsül Kahve Kolombiya 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-kolombiya-10-lu.webp",
+      "/images/products/kapsul-kahve-kolombiya-10-lu-2.webp"
+    ],
+    "badges": [],
+    "stock": 24,
+    "rating": 4.2,
+    "reviewCount": 123,
+    "salesCount": 320,
+    "createdAt": "2026-08-17T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "7 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p042",
+    "slug": "kapsul-kahve-etiyopya-10-lu",
+    "name": "Kapsül Kahve Etiyopya 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-etiyopya-10-lu.webp",
+      "/images/products/kapsul-kahve-etiyopya-10-lu-2.webp"
+    ],
+    "badges": [],
+    "stock": 53,
+    "rating": 4.9,
+    "reviewCount": 14,
+    "salesCount": 687,
+    "createdAt": "2026-06-25T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "5 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p043",
+    "slug": "kapsul-kahve-kafeinsiz-10-lu",
+    "name": "Kapsül Kahve Kafeinsiz 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-kafeinsiz-10-lu.webp",
+      "/images/products/kapsul-kahve-kafeinsiz-10-lu-2.webp"
+    ],
+    "badges": [],
+    "stock": 22,
+    "rating": 4.4,
+    "reviewCount": 45,
+    "salesCount": 94,
+    "createdAt": "2026-05-03T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "6 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p044",
+    "slug": "kapsul-kahve-karamel-10-lu",
+    "name": "Kapsül Kahve Karamel 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-karamel-10-lu.webp",
+      "/images/products/kapsul-kahve-karamel-10-lu-2.webp"
+    ],
+    "badges": [],
+    "stock": 51,
+    "rating": 3.9,
+    "reviewCount": 76,
+    "salesCount": 461,
+    "createdAt": "2026-03-11T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "6 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p045",
+    "slug": "kapsul-kahve-findik-10-lu",
+    "name": "Kapsül Kahve Fındık 10'lu",
+    "brandSlug": "kuzey-kavurma",
+    "brandName": "Kuzey Kavurma",
+    "categorySlug": "kapsul-kahve",
+    "parentSlug": "kahve",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kapsul-kahve-findik-10-lu.webp",
+      "/images/products/kapsul-kahve-findik-10-lu-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 20,
+    "rating": 4.6,
+    "reviewCount": 107,
+    "salesCount": 828,
+    "createdAt": "2026-01-17T00:00:00.000Z",
+    "variants": null,
+    "description": "Geri dönüştürülebilir alüminyum kapsülde tek porsiyonluk kahve.",
+    "details": [
+      {
+        "label": "İçerik",
+        "value": "10 kapsül"
+      },
+      {
+        "label": "Yoğunluk",
+        "value": "6 / 13"
+      },
+      {
+        "label": "Kapsül",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Uyum",
+        "value": "Original tip makineler"
+      }
+    ],
+    "story": "Kapsülü takmadan önce makineden bir fincan sıcak su geçir. Hem fincan ısınır hem de ilk yudum daha dolgun olur."
+  },
+  {
+    "id": "p046",
+    "slug": "siyah-celik-termos-400-ml",
+    "name": "Siyah Çelik Termos 400 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 990,
+    "oldPrice": null,
+    "images": [
+      "/images/products/siyah-celik-termos-400-ml.webp",
+      "/images/products/siyah-celik-termos-400-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 4.1,
+    "reviewCount": 138,
+    "salesCount": 235,
+    "createdAt": "2025-11-25T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "400 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p047",
+    "slug": "siyah-pipetli-tumbler-550-ml",
+    "name": "Siyah Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": 1390,
+    "images": [
+      "/images/products/siyah-pipetli-tumbler-550-ml.webp",
+      "/images/products/siyah-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "salesCount": 602,
+    "createdAt": "2026-11-07T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p048",
+    "slug": "siyah-seramik-kupa-250-ml",
+    "name": "Siyah Seramik Kupa 250 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 320,
+    "oldPrice": null,
+    "images": [
+      "/images/products/siyah-seramik-kupa-250-ml.webp",
+      "/images/products/siyah-seramik-kupa-250-ml-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 47,
+    "rating": 4.3,
+    "reviewCount": 60,
+    "salesCount": 969,
+    "createdAt": "2026-09-15T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "250 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p049",
+    "slug": "beyaz-celik-termos-500-ml",
+    "name": "Beyaz Çelik Termos 500 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 1150,
+    "oldPrice": 1450,
+    "images": [
+      "/images/products/beyaz-celik-termos-500-ml.webp",
+      "/images/products/beyaz-celik-termos-500-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 16,
+    "rating": 3.8,
+    "reviewCount": 91,
+    "salesCount": 376,
+    "createdAt": "2026-07-24T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "500 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p050",
+    "slug": "beyaz-pipetli-tumbler-550-ml",
+    "name": "Beyaz Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/beyaz-pipetli-tumbler-550-ml.webp",
+      "/images/products/beyaz-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 45,
+    "rating": 4.5,
+    "reviewCount": 122,
+    "salesCount": 743,
+    "createdAt": "2026-06-01T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p051",
+    "slug": "beyaz-seramik-kupa-350-ml",
+    "name": "Beyaz Seramik Kupa 350 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 380,
+    "oldPrice": null,
+    "images": [
+      "/images/products/beyaz-seramik-kupa-350-ml.webp",
+      "/images/products/beyaz-seramik-kupa-350-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 14,
+    "rating": 4,
+    "reviewCount": 13,
+    "salesCount": 150,
+    "createdAt": "2026-04-09T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "350 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p052",
+    "slug": "kirmizi-celik-termos-400-ml",
+    "name": "Kırmızı Çelik Termos 400 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 990,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kirmizi-celik-termos-400-ml.webp",
+      "/images/products/kirmizi-celik-termos-400-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 43,
+    "rating": 4.7,
+    "reviewCount": 44,
+    "salesCount": 517,
+    "createdAt": "2026-02-15T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "400 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p053",
+    "slug": "kirmizi-pipetli-tumbler-550-ml",
+    "name": "Kırmızı Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kirmizi-pipetli-tumbler-550-ml.webp",
+      "/images/products/kirmizi-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 12,
+    "rating": 4.2,
+    "reviewCount": 75,
+    "salesCount": 884,
+    "createdAt": "2025-12-24T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p054",
+    "slug": "kirmizi-seramik-kupa-250-ml",
+    "name": "Kırmızı Seramik Kupa 250 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 320,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kirmizi-seramik-kupa-250-ml.webp",
+      "/images/products/kirmizi-seramik-kupa-250-ml-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 41,
+    "rating": 4.9,
+    "reviewCount": 106,
+    "salesCount": 291,
+    "createdAt": "2026-12-06T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "250 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p055",
+    "slug": "lacivert-celik-termos-500-ml",
+    "name": "Lacivert Çelik Termos 500 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 1150,
+    "oldPrice": null,
+    "images": [
+      "/images/products/lacivert-celik-termos-500-ml.webp",
+      "/images/products/lacivert-celik-termos-500-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 10,
+    "rating": 4.4,
+    "reviewCount": 137,
+    "salesCount": 658,
+    "createdAt": "2026-10-14T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "500 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p056",
+    "slug": "lacivert-pipetli-tumbler-550-ml",
+    "name": "Lacivert Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/lacivert-pipetli-tumbler-550-ml.webp",
+      "/images/products/lacivert-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 39,
+    "rating": 3.9,
+    "reviewCount": 28,
+    "salesCount": 65,
+    "createdAt": "2026-08-22T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p057",
+    "slug": "lacivert-seramik-kupa-350-ml",
+    "name": "Lacivert Seramik Kupa 350 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 380,
+    "oldPrice": null,
+    "images": [
+      "/images/products/lacivert-seramik-kupa-350-ml.webp",
+      "/images/products/lacivert-seramik-kupa-350-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 8,
+    "rating": 4.6,
+    "reviewCount": 59,
+    "salesCount": 432,
+    "createdAt": "2026-06-30T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "350 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p058",
+    "slug": "orman-yesili-celik-termos-400-ml",
+    "name": "Orman Yeşili Çelik Termos 400 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 990,
+    "oldPrice": 1450,
+    "images": [
+      "/images/products/orman-yesili-celik-termos-400-ml.webp",
+      "/images/products/orman-yesili-celik-termos-400-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 37,
+    "rating": 4.1,
+    "reviewCount": 90,
+    "salesCount": 799,
+    "createdAt": "2026-05-08T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "400 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p059",
+    "slug": "orman-yesili-pipetli-tumbler-550-ml",
+    "name": "Orman Yeşili Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": 1390,
+    "images": [
+      "/images/products/orman-yesili-pipetli-tumbler-550-ml.webp",
+      "/images/products/orman-yesili-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 6,
+    "rating": 4.8,
+    "reviewCount": 121,
+    "salesCount": 206,
+    "createdAt": "2026-03-16T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p060",
+    "slug": "orman-yesili-seramik-kupa-250-ml",
+    "name": "Orman Yeşili Seramik Kupa 250 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 320,
+    "oldPrice": null,
+    "images": [
+      "/images/products/orman-yesili-seramik-kupa-250-ml.webp",
+      "/images/products/orman-yesili-seramik-kupa-250-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 35,
+    "rating": 4.3,
+    "reviewCount": 12,
+    "salesCount": 573,
+    "createdAt": "2026-01-22T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "250 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p061",
+    "slug": "pudra-celik-termos-500-ml",
+    "name": "Pudra Çelik Termos 500 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 1150,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pudra-celik-termos-500-ml.webp",
+      "/images/products/pudra-celik-termos-500-ml-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 4,
+    "rating": 3.8,
+    "reviewCount": 43,
+    "salesCount": 940,
+    "createdAt": "2025-11-30T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "500 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p062",
+    "slug": "pudra-pipetli-tumbler-550-ml",
+    "name": "Pudra Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pudra-pipetli-tumbler-550-ml.webp",
+      "/images/products/pudra-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 33,
+    "rating": 4.5,
+    "reviewCount": 74,
+    "salesCount": 347,
+    "createdAt": "2026-11-12T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p063",
+    "slug": "pudra-seramik-kupa-350-ml",
+    "name": "Pudra Seramik Kupa 350 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 380,
+    "oldPrice": null,
+    "images": [
+      "/images/products/pudra-seramik-kupa-350-ml.webp",
+      "/images/products/pudra-seramik-kupa-350-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 4,
+    "reviewCount": 105,
+    "salesCount": 714,
+    "createdAt": "2026-09-20T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "350 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p064",
+    "slug": "kum-celik-termos-400-ml",
+    "name": "Kum Çelik Termos 400 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 990,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kum-celik-termos-400-ml.webp",
+      "/images/products/kum-celik-termos-400-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 31,
+    "rating": 4.7,
+    "reviewCount": 136,
+    "salesCount": 121,
+    "createdAt": "2026-07-29T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "400 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p065",
+    "slug": "kum-pipetli-tumbler-550-ml",
+    "name": "Kum Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kum-pipetli-tumbler-550-ml.webp",
+      "/images/products/kum-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 60,
+    "rating": 4.2,
+    "reviewCount": 27,
+    "salesCount": 488,
+    "createdAt": "2026-06-06T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p066",
+    "slug": "kum-seramik-kupa-250-ml",
+    "name": "Kum Seramik Kupa 250 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 320,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kum-seramik-kupa-250-ml.webp",
+      "/images/products/kum-seramik-kupa-250-ml-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 29,
+    "rating": 4.9,
+    "reviewCount": 58,
+    "salesCount": 855,
+    "createdAt": "2026-04-14T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "250 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p067",
+    "slug": "antrasit-celik-termos-500-ml",
+    "name": "Antrasit Çelik Termos 500 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 1150,
+    "oldPrice": 1450,
+    "images": [
+      "/images/products/antrasit-celik-termos-500-ml.webp",
+      "/images/products/antrasit-celik-termos-500-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 58,
+    "rating": 4.4,
+    "reviewCount": 89,
+    "salesCount": 262,
+    "createdAt": "2026-02-20T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "500 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p068",
+    "slug": "antrasit-pipetli-tumbler-550-ml",
+    "name": "Antrasit Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/antrasit-pipetli-tumbler-550-ml.webp",
+      "/images/products/antrasit-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 27,
+    "rating": 3.9,
+    "reviewCount": 120,
+    "salesCount": 629,
+    "createdAt": "2025-12-29T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p069",
+    "slug": "antrasit-seramik-kupa-350-ml",
+    "name": "Antrasit Seramik Kupa 350 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 380,
+    "oldPrice": null,
+    "images": [
+      "/images/products/antrasit-seramik-kupa-350-ml.webp",
+      "/images/products/antrasit-seramik-kupa-350-ml-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 56,
+    "rating": 4.6,
+    "reviewCount": 11,
+    "salesCount": 996,
+    "createdAt": "2026-12-11T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "350 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p070",
+    "slug": "gok-mavisi-celik-termos-400-ml",
+    "name": "Gök Mavisi Çelik Termos 400 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 990,
+    "oldPrice": null,
+    "images": [
+      "/images/products/gok-mavisi-celik-termos-400-ml.webp",
+      "/images/products/gok-mavisi-celik-termos-400-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 25,
+    "rating": 4.1,
+    "reviewCount": 42,
+    "salesCount": 403,
+    "createdAt": "2026-10-19T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "400 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p071",
+    "slug": "gok-mavisi-pipetli-tumbler-550-ml",
+    "name": "Gök Mavisi Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": 1390,
+    "images": [
+      "/images/products/gok-mavisi-pipetli-tumbler-550-ml.webp",
+      "/images/products/gok-mavisi-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 54,
+    "rating": 4.8,
+    "reviewCount": 73,
+    "salesCount": 770,
+    "createdAt": "2026-08-27T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p072",
+    "slug": "gok-mavisi-seramik-kupa-250-ml",
+    "name": "Gök Mavisi Seramik Kupa 250 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 320,
+    "oldPrice": null,
+    "images": [
+      "/images/products/gok-mavisi-seramik-kupa-250-ml.webp",
+      "/images/products/gok-mavisi-seramik-kupa-250-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 23,
+    "rating": 4.3,
+    "reviewCount": 104,
+    "salesCount": 177,
+    "createdAt": "2026-07-05T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "250 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p073",
+    "slug": "hardal-celik-termos-500-ml",
+    "name": "Hardal Çelik Termos 500 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "termos",
+    "parentSlug": "termos-kupa",
+    "price": 1150,
+    "oldPrice": null,
+    "images": [
+      "/images/products/hardal-celik-termos-500-ml.webp",
+      "/images/products/hardal-celik-termos-500-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 52,
+    "rating": 3.8,
+    "reviewCount": 135,
+    "salesCount": 544,
+    "createdAt": "2026-05-13T00:00:00.000Z",
+    "variants": null,
+    "description": "Vakumlu çift cidar sayesinde altı saat sıcak, on iki saat soğuk tutar.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "500 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "304 paslanmaz çelik"
+      },
+      {
+        "label": "Kapak",
+        "value": "Sızdırmaz, tek elle açılır"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Kullanmadan önce termosu iki dakika sıcak suyla doldurup boşalt. Bu ön ısıtma, kahvenin sıcak kalma süresini belirgin biçimde uzatır."
+  },
+  {
+    "id": "p074",
+    "slug": "hardal-pipetli-tumbler-550-ml",
+    "name": "Hardal Pipetli Tumbler 550 ml",
+    "brandSlug": "termoda",
+    "brandName": "Termoda",
+    "categorySlug": "tumbler",
+    "parentSlug": "termos-kupa",
+    "price": 1050,
+    "oldPrice": null,
+    "images": [
+      "/images/products/hardal-pipetli-tumbler-550-ml.webp",
+      "/images/products/hardal-pipetli-tumbler-550-ml-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 21,
+    "rating": 4.5,
+    "reviewCount": 26,
+    "salesCount": 911,
+    "createdAt": "2026-03-21T00:00:00.000Z",
+    "variants": null,
+    "description": "Soğuk kahve ve limonata için pipetli, geniş ağızlı bardak.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "550 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik, BPA içermeyen kapak"
+      },
+      {
+        "label": "Pipet",
+        "value": "Yıkanabilir, fırçası içinde"
+      },
+      {
+        "label": "Bakım",
+        "value": "Elde yıkanır"
+      }
+    ],
+    "story": "Buzlu latte için bardağı yarıya kadar buzla doldur, önce sütü, en son espressoyu ekle. Katmanlar daha uzun süre ayrı kalır."
+  },
+  {
+    "id": "p075",
+    "slug": "hardal-seramik-kupa-350-ml",
+    "name": "Hardal Seramik Kupa 350 ml",
+    "brandSlug": "porselen-34",
+    "brandName": "Porselen 34",
+    "categorySlug": "kupa",
+    "parentSlug": "termos-kupa",
+    "price": 380,
+    "oldPrice": null,
+    "images": [
+      "/images/products/hardal-seramik-kupa-350-ml.webp",
+      "/images/products/hardal-seramik-kupa-350-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 50,
+    "rating": 4,
+    "reviewCount": 57,
+    "salesCount": 318,
+    "createdAt": "2026-01-27T00:00:00.000Z",
+    "variants": {
+      "label": "Paket",
+      "options": [
+        {
+          "id": "tekli",
+          "label": "Tekli"
+        },
+        {
+          "id": "ikili",
+          "label": "İkili set"
+        }
+      ]
+    },
+    "description": "Elde sırlanan, kalın cidarlı seramik kupa.",
+    "details": [
+      {
+        "label": "Hacim",
+        "value": "350 ml"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Bakım",
+        "value": "Bulaşık makinesinde yıkanabilir"
+      },
+      {
+        "label": "Mikrodalga",
+        "value": "Uygun"
+      }
+    ],
+    "story": "Sır elde uygulandığı için her kupanın tonu biraz farklıdır. Bu bir kusur değil, üretim biçiminin izidir."
+  },
+  {
+    "id": "p076",
+    "slug": "seramik-v60-dripper-02",
+    "name": "Seramik V60 Dripper 02",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 690,
+    "oldPrice": null,
+    "images": [
+      "/images/products/seramik-v60-dripper-02.webp",
+      "/images/products/seramik-v60-dripper-02-2.webp"
+    ],
+    "badges": [],
+    "stock": 19,
+    "rating": 4.7,
+    "reviewCount": 88,
+    "salesCount": 685,
+    "createdAt": "2025-12-05T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Seramik"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Filtreyi koyduktan sonra sıcak suyla ıslat; kâğıt tadı gider, dripper ısınır."
+  },
+  {
+    "id": "p077",
+    "slug": "cam-v60-dripper-01",
+    "name": "Cam V60 Dripper 01",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 540,
+    "oldPrice": null,
+    "images": [
+      "/images/products/cam-v60-dripper-01.webp",
+      "/images/products/cam-v60-dripper-01-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 48,
+    "rating": 4.2,
+    "reviewCount": 119,
+    "salesCount": 92,
+    "createdAt": "2026-11-17T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Isıya dayanıklı cam"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Tek kişilik demlemede 15 g kahve ve 240 g su ile başla."
+  },
+  {
+    "id": "p078",
+    "slug": "french-press-600-ml",
+    "name": "French Press 600 ml",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 890,
+    "oldPrice": null,
+    "images": [
+      "/images/products/french-press-600-ml.webp",
+      "/images/products/french-press-600-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 17,
+    "rating": 4.9,
+    "reviewCount": 10,
+    "salesCount": 459,
+    "createdAt": "2026-09-25T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Cam ve çelik"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Dört dakika beklet, üstteki köpüğü kaşıkla al, sonra yavaşça bastır."
+  },
+  {
+    "id": "p079",
+    "slug": "french-press-1-l",
+    "name": "French Press 1 L",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 1190,
+    "oldPrice": null,
+    "images": [
+      "/images/products/french-press-1-l.webp",
+      "/images/products/french-press-1-l-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 46,
+    "rating": 4.4,
+    "reviewCount": 41,
+    "salesCount": 826,
+    "createdAt": "2026-08-03T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Cam ve çelik"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Kalın öğütüm kullan; ince öğütüm bardağa tortu bırakır."
+  },
+  {
+    "id": "p080",
+    "slug": "moka-pot-3-fincan",
+    "name": "Moka Pot 3 Fincan",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 760,
+    "oldPrice": null,
+    "images": [
+      "/images/products/moka-pot-3-fincan.webp",
+      "/images/products/moka-pot-3-fincan-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 3.9,
+    "reviewCount": 72,
+    "salesCount": 233,
+    "createdAt": "2026-06-11T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Alt hazneye sıcak su koyarsan kahve ocakta yanmaz."
+  },
+  {
+    "id": "p081",
+    "slug": "moka-pot-6-fincan",
+    "name": "Moka Pot 6 Fincan",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 1080,
+    "oldPrice": null,
+    "images": [
+      "/images/products/moka-pot-6-fincan.webp",
+      "/images/products/moka-pot-6-fincan-2.webp"
+    ],
+    "badges": [],
+    "stock": 44,
+    "rating": 4.6,
+    "reviewCount": 103,
+    "salesCount": 600,
+    "createdAt": "2026-04-19T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Alüminyum"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Kahveyi bastırmadan doldur ve ses değişince ocaktan al."
+  },
+  {
+    "id": "p082",
+    "slug": "cam-karaf-demleyici-6-fincan",
+    "name": "Cam Karaf Demleyici 6 Fincan",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 1350,
+    "oldPrice": 1620,
+    "images": [
+      "/images/products/cam-karaf-demleyici-6-fincan.webp",
+      "/images/products/cam-karaf-demleyici-6-fincan-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 13,
+    "rating": 4.1,
+    "reviewCount": 134,
+    "salesCount": 967,
+    "createdAt": "2026-02-25T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Borosilikat cam"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Filtrenin üç katlı tarafını ağız kısmına getir; hava akışı kapanmaz."
+  },
+  {
+    "id": "p083",
+    "slug": "kugu-boyunlu-kettle-1-l",
+    "name": "Kuğu Boyunlu Kettle 1 L",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 1890,
+    "oldPrice": 2270,
+    "images": [
+      "/images/products/kugu-boyunlu-kettle-1-l.webp",
+      "/images/products/kugu-boyunlu-kettle-1-l-2.webp"
+    ],
+    "badges": [],
+    "stock": 42,
+    "rating": 4.8,
+    "reviewCount": 25,
+    "salesCount": 374,
+    "createdAt": "2026-01-03T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Suyu merkezden dışa doğru, ince ve kesintisiz dök."
+  },
+  {
+    "id": "p084",
+    "slug": "sut-potu-350-ml",
+    "name": "Süt Potu 350 ml",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 420,
+    "oldPrice": null,
+    "images": [
+      "/images/products/sut-potu-350-ml.webp",
+      "/images/products/sut-potu-350-ml-2.webp"
+    ],
+    "badges": [],
+    "stock": 11,
+    "rating": 4.3,
+    "reviewCount": 56,
+    "salesCount": 741,
+    "createdAt": "2025-11-11T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "Paslanmaz çelik"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Sütü 65 °C'yi geçirmeden ısıt; daha yüksek sıcaklıkta tatlılığını kaybeder."
+  },
+  {
+    "id": "p085",
+    "slug": "zamanlayicili-barista-terazisi",
+    "name": "Zamanlayıcılı Barista Terazisi",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "demleme-ekipmanlari",
+    "parentSlug": "aksesuar",
+    "price": 1650,
+    "oldPrice": 1980,
+    "images": [
+      "/images/products/zamanlayicili-barista-terazisi.webp",
+      "/images/products/zamanlayicili-barista-terazisi-2.webp"
+    ],
+    "badges": [],
+    "stock": 40,
+    "rating": 3.8,
+    "reviewCount": 87,
+    "salesCount": 148,
+    "createdAt": "2026-10-24T00:00:00.000Z",
+    "variants": null,
+    "description": "Evde kafe kalitesinde demleme için günlük kullanıma uygun ekipman.",
+    "details": [
+      {
+        "label": "Malzeme",
+        "value": "ABS ve cam"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      },
+      {
+        "label": "Yedek Parça",
+        "value": "Mevcut"
+      }
+    ],
+    "story": "Kahveyi ve suyu tartmak, tarifi ertesi gün aynen tekrarlamanı sağlar."
+  },
+  {
+    "id": "p086",
+    "slug": "el-degirmeni-kompakt",
+    "name": "El Değirmeni Kompakt",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "degirmen",
+    "parentSlug": "aksesuar",
+    "price": 1450,
+    "oldPrice": null,
+    "images": [
+      "/images/products/el-degirmeni-kompakt.webp",
+      "/images/products/el-degirmeni-kompakt-2.webp"
+    ],
+    "badges": [],
+    "stock": 9,
+    "rating": 4.5,
+    "reviewCount": 118,
+    "salesCount": 515,
+    "createdAt": "2026-09-01T00:00:00.000Z",
+    "variants": null,
+    "description": "Türk kahvesinden french press'e kadar ayarlanabilir öğütüm.",
+    "details": [
+      {
+        "label": "Bıçak",
+        "value": "Seramik"
+      },
+      {
+        "label": "Kapasite",
+        "value": "30 g"
+      },
+      {
+        "label": "Öğütüm Ayarı",
+        "value": "Kademeli"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      }
+    ],
+    "story": "Demlemeden hemen önce öğüt. Öğütülmüş kahve aromasının büyük bölümünü ilk yarım saatte kaybeder."
+  },
+  {
+    "id": "p087",
+    "slug": "el-degirmeni-pro-celik",
+    "name": "El Değirmeni Pro Çelik",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "degirmen",
+    "parentSlug": "aksesuar",
+    "price": 2890,
+    "oldPrice": null,
+    "images": [
+      "/images/products/el-degirmeni-pro-celik.webp",
+      "/images/products/el-degirmeni-pro-celik-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 38,
+    "rating": 4,
+    "reviewCount": 9,
+    "salesCount": 882,
+    "createdAt": "2026-07-10T00:00:00.000Z",
+    "variants": null,
+    "description": "Türk kahvesinden french press'e kadar ayarlanabilir öğütüm.",
+    "details": [
+      {
+        "label": "Bıçak",
+        "value": "Paslanmaz çelik"
+      },
+      {
+        "label": "Kapasite",
+        "value": "30 g"
+      },
+      {
+        "label": "Öğütüm Ayarı",
+        "value": "Kademeli"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      }
+    ],
+    "story": "Demlemeden hemen önce öğüt. Öğütülmüş kahve aromasının büyük bölümünü ilk yarım saatte kaybeder."
+  },
+  {
+    "id": "p088",
+    "slug": "ahsap-kollu-degirmen",
+    "name": "Ahşap Kollu Değirmen",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "degirmen",
+    "parentSlug": "aksesuar",
+    "price": 1790,
+    "oldPrice": null,
+    "images": [
+      "/images/products/ahsap-kollu-degirmen.webp",
+      "/images/products/ahsap-kollu-degirmen-2.webp"
+    ],
+    "badges": [],
+    "stock": 7,
+    "rating": 4.7,
+    "reviewCount": 40,
+    "salesCount": 289,
+    "createdAt": "2026-05-18T00:00:00.000Z",
+    "variants": null,
+    "description": "Türk kahvesinden french press'e kadar ayarlanabilir öğütüm.",
+    "details": [
+      {
+        "label": "Bıçak",
+        "value": "Seramik"
+      },
+      {
+        "label": "Kapasite",
+        "value": "30 g"
+      },
+      {
+        "label": "Öğütüm Ayarı",
+        "value": "Kademeli"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      }
+    ],
+    "story": "Demlemeden hemen önce öğüt. Öğütülmüş kahve aromasının büyük bölümünü ilk yarım saatte kaybeder."
+  },
+  {
+    "id": "p089",
+    "slug": "elektrikli-konik-degirmen",
+    "name": "Elektrikli Konik Değirmen",
+    "brandSlug": "moka-atolyesi",
+    "brandName": "Moka Atölyesi",
+    "categorySlug": "degirmen",
+    "parentSlug": "aksesuar",
+    "price": 4650,
+    "oldPrice": 5400,
+    "images": [
+      "/images/products/elektrikli-konik-degirmen.webp",
+      "/images/products/elektrikli-konik-degirmen-2.webp"
+    ],
+    "badges": [],
+    "stock": 36,
+    "rating": 4.2,
+    "reviewCount": 71,
+    "salesCount": 656,
+    "createdAt": "2026-03-26T00:00:00.000Z",
+    "variants": null,
+    "description": "Türk kahvesinden french press'e kadar ayarlanabilir öğütüm.",
+    "details": [
+      {
+        "label": "Bıçak",
+        "value": "Konik çelik"
+      },
+      {
+        "label": "Kapasite",
+        "value": "30 g"
+      },
+      {
+        "label": "Öğütüm Ayarı",
+        "value": "Kademeli"
+      },
+      {
+        "label": "Garanti",
+        "value": "2 yıl"
+      }
+    ],
+    "story": "Demlemeden hemen önce öğüt. Öğütülmüş kahve aromasının büyük bölümünü ilk yarım saatte kaybeder."
+  },
+  {
+    "id": "p090",
+    "slug": "siyah-bez-canta",
+    "name": "Siyah Bez Çanta",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/siyah-bez-canta.webp",
+      "/images/products/siyah-bez-canta-2.webp"
+    ],
+    "badges": [],
+    "stock": 5,
+    "rating": 4.9,
+    "reviewCount": 102,
+    "salesCount": 63,
+    "createdAt": "2026-02-01T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p091",
+    "slug": "krem-bez-canta",
+    "name": "Krem Bez Çanta",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 290,
+    "oldPrice": null,
+    "images": [
+      "/images/products/krem-bez-canta.webp",
+      "/images/products/krem-bez-canta-2.webp"
+    ],
+    "badges": [],
+    "stock": 34,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "salesCount": 430,
+    "createdAt": "2025-12-10T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p092",
+    "slug": "kahve-kokulu-mum",
+    "name": "Kahve Kokulu Mum",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 420,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kahve-kokulu-mum.webp",
+      "/images/products/kahve-kokulu-mum-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 63,
+    "rating": 3.9,
+    "reviewCount": 24,
+    "salesCount": 797,
+    "createdAt": "2026-11-22T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p093",
+    "slug": "cekirdek-anahtarlik",
+    "name": "Çekirdek Anahtarlık",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 160,
+    "oldPrice": null,
+    "images": [
+      "/images/products/cekirdek-anahtarlik.webp",
+      "/images/products/cekirdek-anahtarlik-2.webp"
+    ],
+    "badges": [],
+    "stock": 32,
+    "rating": 4.6,
+    "reviewCount": 55,
+    "salesCount": 204,
+    "createdAt": "2026-09-30T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p094",
+    "slug": "cikartma-seti",
+    "name": "Çıkartma Seti",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 90,
+    "oldPrice": null,
+    "images": [
+      "/images/products/cikartma-seti.webp",
+      "/images/products/cikartma-seti-2.webp"
+    ],
+    "badges": [],
+    "stock": 61,
+    "rating": 4.1,
+    "reviewCount": 86,
+    "salesCount": 571,
+    "createdAt": "2026-08-08T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p095",
+    "slug": "demleme-defteri",
+    "name": "Demleme Defteri",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 240,
+    "oldPrice": null,
+    "images": [
+      "/images/products/demleme-defteri.webp",
+      "/images/products/demleme-defteri-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 30,
+    "rating": 4.8,
+    "reviewCount": 117,
+    "salesCount": 938,
+    "createdAt": "2026-06-16T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p096",
+    "slug": "klasik-hediye-kutusu",
+    "name": "Klasik Hediye Kutusu",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 1490,
+    "oldPrice": null,
+    "images": [
+      "/images/products/klasik-hediye-kutusu.webp",
+      "/images/products/klasik-hediye-kutusu-2.webp"
+    ],
+    "badges": [],
+    "stock": 59,
+    "rating": 4.3,
+    "reviewCount": 8,
+    "salesCount": 345,
+    "createdAt": "2026-04-24T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p097",
+    "slug": "demleme-hediye-kutusu",
+    "name": "Demleme Hediye Kutusu",
+    "brandSlug": "kese-kagidi",
+    "brandName": "Kese Kâğıdı",
+    "categorySlug": "hediyelik",
+    "parentSlug": "aksesuar",
+    "price": 2490,
+    "oldPrice": 2890,
+    "images": [
+      "/images/products/demleme-hediye-kutusu.webp",
+      "/images/products/demleme-hediye-kutusu-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 3.8,
+    "reviewCount": 39,
+    "salesCount": 712,
+    "createdAt": "2026-03-02T00:00:00.000Z",
+    "variants": null,
+    "description": "Kahve seven birine küçük ama düşünülmüş bir hediye.",
+    "details": [
+      {
+        "label": "Paketleme",
+        "value": "Geri dönüştürülmüş kâğıt"
+      },
+      {
+        "label": "Hediye Notu",
+        "value": "Ödeme adımında eklenebilir"
+      }
+    ],
+    "story": "Hediyenin yanına en sevdiğin demleme tarifini elle yaz. Kutudan çıkan en kalıcı parça çoğu zaman o not olur."
+  },
+  {
+    "id": "p098",
+    "slug": "rize-siyah-cay-500-g",
+    "name": "Rize Siyah Çay 500 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "siyah-cay",
+    "parentSlug": "caylar",
+    "price": 260,
+    "oldPrice": null,
+    "images": [
+      "/images/products/rize-siyah-cay-500-g.webp",
+      "/images/products/rize-siyah-cay-500-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 57,
+    "rating": 4.5,
+    "reviewCount": 70,
+    "salesCount": 119,
+    "createdAt": "2026-01-08T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "95 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "12-15 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçerir"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p099",
+    "slug": "earl-grey-100-g",
+    "name": "Earl Grey 100 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "siyah-cay",
+    "parentSlug": "caylar",
+    "price": 230,
+    "oldPrice": null,
+    "images": [
+      "/images/products/earl-grey-100-g.webp",
+      "/images/products/earl-grey-100-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 26,
+    "rating": 4,
+    "reviewCount": 101,
+    "salesCount": 486,
+    "createdAt": "2025-11-16T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "95 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "12-15 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçerir"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p100",
+    "slug": "seylan-yaprak-cay-250-g",
+    "name": "Seylan Yaprak Çay 250 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "siyah-cay",
+    "parentSlug": "caylar",
+    "price": 280,
+    "oldPrice": 340,
+    "images": [
+      "/images/products/seylan-yaprak-cay-250-g.webp",
+      "/images/products/seylan-yaprak-cay-250-g-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 55,
+    "rating": 4.7,
+    "reviewCount": 132,
+    "salesCount": 853,
+    "createdAt": "2026-10-29T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "95 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "12-15 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçerir"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p101",
+    "slug": "kahvalti-harmani-20-li",
+    "name": "Kahvaltı Harmanı 20'li",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "siyah-cay",
+    "parentSlug": "caylar",
+    "price": 190,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kahvalti-harmani-20-li.webp",
+      "/images/products/kahvalti-harmani-20-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 24,
+    "rating": 4.2,
+    "reviewCount": 23,
+    "salesCount": 260,
+    "createdAt": "2026-09-06T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "95 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "12-15 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçerir"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p102",
+    "slug": "ihlamur-50-g",
+    "name": "Ihlamur 50 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "bitki-cayi",
+    "parentSlug": "caylar",
+    "price": 170,
+    "oldPrice": null,
+    "images": [
+      "/images/products/ihlamur-50-g.webp",
+      "/images/products/ihlamur-50-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 53,
+    "rating": 4.9,
+    "reviewCount": 54,
+    "salesCount": 627,
+    "createdAt": "2026-07-15T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "85 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "5 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçermez"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p103",
+    "slug": "papatya-50-g",
+    "name": "Papatya 50 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "bitki-cayi",
+    "parentSlug": "caylar",
+    "price": 160,
+    "oldPrice": null,
+    "images": [
+      "/images/products/papatya-50-g.webp",
+      "/images/products/papatya-50-g-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 22,
+    "rating": 4.4,
+    "reviewCount": 85,
+    "salesCount": 994,
+    "createdAt": "2026-05-23T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "85 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "5 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçermez"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p104",
+    "slug": "kis-cayi-100-g",
+    "name": "Kış Çayı 100 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "bitki-cayi",
+    "parentSlug": "caylar",
+    "price": 220,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kis-cayi-100-g.webp",
+      "/images/products/kis-cayi-100-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 51,
+    "rating": 3.9,
+    "reviewCount": 116,
+    "salesCount": 401,
+    "createdAt": "2026-03-31T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "85 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "5 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçermez"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p105",
+    "slug": "nane-limon-20-li",
+    "name": "Nane Limon 20'li",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "bitki-cayi",
+    "parentSlug": "caylar",
+    "price": 170,
+    "oldPrice": null,
+    "images": [
+      "/images/products/nane-limon-20-li.webp",
+      "/images/products/nane-limon-20-li-2.webp"
+    ],
+    "badges": [],
+    "stock": 20,
+    "rating": 4.6,
+    "reviewCount": 7,
+    "salesCount": 768,
+    "createdAt": "2026-02-06T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "85 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "5 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçermez"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p106",
+    "slug": "hibiskus-50-g",
+    "name": "Hibiskus 50 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "bitki-cayi",
+    "parentSlug": "caylar",
+    "price": 170,
+    "oldPrice": null,
+    "images": [
+      "/images/products/hibiskus-50-g.webp",
+      "/images/products/hibiskus-50-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 49,
+    "rating": 4.1,
+    "reviewCount": 38,
+    "salesCount": 175,
+    "createdAt": "2025-12-15T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "85 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "5 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "İçermez"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p107",
+    "slug": "yasemin-yesil-cay-100-g",
+    "name": "Yasemin Yeşil Çay 100 g",
+    "brandSlug": "yaprak-cay",
+    "brandName": "Yaprak Çay",
+    "categorySlug": "bitki-cayi",
+    "parentSlug": "caylar",
+    "price": 250,
+    "oldPrice": null,
+    "images": [
+      "/images/products/yasemin-yesil-cay-100-g.webp",
+      "/images/products/yasemin-yesil-cay-100-g-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 18,
+    "rating": 4.8,
+    "reviewCount": 69,
+    "salesCount": 542,
+    "createdAt": "2026-11-27T00:00:00.000Z",
+    "variants": null,
+    "description": "Katkısız, kokusunu koruyan metal kutuda.",
+    "details": [
+      {
+        "label": "Demleme Sıcaklığı",
+        "value": "85 °C"
+      },
+      {
+        "label": "Demleme Süresi",
+        "value": "5 dakika"
+      },
+      {
+        "label": "Kafein",
+        "value": "Az"
+      }
+    ],
+    "story": "Çayı kaynar suyla değil, kaynadıktan bir iki dakika sonra demle. Yapraklar yanmaz, tadı daha yumuşak olur."
+  },
+  {
+    "id": "p108",
+    "slug": "bitter-cikolata-70",
+    "name": "Bitter Çikolata %70",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "cikolata",
+    "parentSlug": "atistirmaliklar",
+    "price": 180,
+    "oldPrice": null,
+    "images": [
+      "/images/products/bitter-cikolata-70.webp",
+      "/images/products/bitter-cikolata-70-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 47,
+    "rating": 4.3,
+    "reviewCount": 100,
+    "salesCount": 909,
+    "createdAt": "2026-10-05T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Süt ve fındık izi içerebilir"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p109",
+    "slug": "sutlu-cikolata",
+    "name": "Sütlü Çikolata",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "cikolata",
+    "parentSlug": "atistirmaliklar",
+    "price": 160,
+    "oldPrice": null,
+    "images": [
+      "/images/products/sutlu-cikolata.webp",
+      "/images/products/sutlu-cikolata-2.webp"
+    ],
+    "badges": [],
+    "stock": 16,
+    "rating": 3.8,
+    "reviewCount": 131,
+    "salesCount": 316,
+    "createdAt": "2026-08-13T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Süt ve fındık izi içerebilir"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p110",
+    "slug": "kahveli-bitter-cikolata",
+    "name": "Kahveli Bitter Çikolata",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "cikolata",
+    "parentSlug": "atistirmaliklar",
+    "price": 190,
+    "oldPrice": null,
+    "images": [
+      "/images/products/kahveli-bitter-cikolata.webp",
+      "/images/products/kahveli-bitter-cikolata-2.webp"
+    ],
+    "badges": [],
+    "stock": 45,
+    "rating": 4.5,
+    "reviewCount": 22,
+    "salesCount": 683,
+    "createdAt": "2026-06-21T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Süt ve fındık izi içerebilir"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p111",
+    "slug": "findikli-sutlu-cikolata",
+    "name": "Fındıklı Sütlü Çikolata",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "cikolata",
+    "parentSlug": "atistirmaliklar",
+    "price": 190,
+    "oldPrice": null,
+    "images": [
+      "/images/products/findikli-sutlu-cikolata.webp",
+      "/images/products/findikli-sutlu-cikolata-2.webp"
+    ],
+    "badges": [],
+    "stock": 14,
+    "rating": 4,
+    "reviewCount": 53,
+    "salesCount": 90,
+    "createdAt": "2026-04-29T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Süt ve fındık izi içerebilir"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p112",
+    "slug": "portakalli-bitter-cikolata",
+    "name": "Portakallı Bitter Çikolata",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "cikolata",
+    "parentSlug": "atistirmaliklar",
+    "price": 190,
+    "oldPrice": null,
+    "images": [
+      "/images/products/portakalli-bitter-cikolata.webp",
+      "/images/products/portakalli-bitter-cikolata-2.webp"
+    ],
+    "badges": [],
+    "stock": 43,
+    "rating": 4.7,
+    "reviewCount": 84,
+    "salesCount": 457,
+    "createdAt": "2026-03-07T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Süt ve fındık izi içerebilir"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p113",
+    "slug": "bitter-kapli-gofret-3-lu",
+    "name": "Bitter Kaplı Gofret 3'lü",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "gofret-kurabiye",
+    "parentSlug": "atistirmaliklar",
+    "price": 240,
+    "oldPrice": 290,
+    "images": [
+      "/images/products/bitter-kapli-gofret-3-lu.webp",
+      "/images/products/bitter-kapli-gofret-3-lu-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 12,
+    "rating": 4.2,
+    "reviewCount": 115,
+    "salesCount": 824,
+    "createdAt": "2026-01-13T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Gluten, süt, yumurta"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p114",
+    "slug": "karamelli-waffle-3-lu",
+    "name": "Karamelli Waffle 3'lü",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "gofret-kurabiye",
+    "parentSlug": "atistirmaliklar",
+    "price": 220,
+    "oldPrice": null,
+    "images": [
+      "/images/products/karamelli-waffle-3-lu.webp",
+      "/images/products/karamelli-waffle-3-lu-2.webp"
+    ],
+    "badges": [],
+    "stock": 0,
+    "rating": 4.9,
+    "reviewCount": 6,
+    "salesCount": 231,
+    "createdAt": "2025-11-21T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Gluten, süt, yumurta"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p115",
+    "slug": "damla-cikolatali-kurabiye-150-g",
+    "name": "Damla Çikolatalı Kurabiye 150 g",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "gofret-kurabiye",
+    "parentSlug": "atistirmaliklar",
+    "price": 210,
+    "oldPrice": null,
+    "images": [
+      "/images/products/damla-cikolatali-kurabiye-150-g.webp",
+      "/images/products/damla-cikolatali-kurabiye-150-g-2.webp"
+    ],
+    "badges": [
+      "new"
+    ],
+    "stock": 10,
+    "rating": 4.4,
+    "reviewCount": 37,
+    "salesCount": 598,
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Gluten, süt, yumurta"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p116",
+    "slug": "yulafli-kurabiye-150-g",
+    "name": "Yulaflı Kurabiye 150 g",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "gofret-kurabiye",
+    "parentSlug": "atistirmaliklar",
+    "price": 200,
+    "oldPrice": null,
+    "images": [
+      "/images/products/yulafli-kurabiye-150-g.webp",
+      "/images/products/yulafli-kurabiye-150-g-2.webp"
+    ],
+    "badges": [
+      "bestseller"
+    ],
+    "stock": 39,
+    "rating": 3.9,
+    "reviewCount": 68,
+    "salesCount": 965,
+    "createdAt": "2026-09-11T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Gluten, süt, yumurta"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  },
+  {
+    "id": "p117",
+    "slug": "tarcinli-kurabiye-150-g",
+    "name": "Tarçınlı Kurabiye 150 g",
+    "brandSlug": "kakao-evi",
+    "brandName": "Kakao Evi",
+    "categorySlug": "gofret-kurabiye",
+    "parentSlug": "atistirmaliklar",
+    "price": 200,
+    "oldPrice": null,
+    "images": [
+      "/images/products/tarcinli-kurabiye-150-g.webp",
+      "/images/products/tarcinli-kurabiye-150-g-2.webp"
+    ],
+    "badges": [],
+    "stock": 8,
+    "rating": 4.6,
+    "reviewCount": 99,
+    "salesCount": 372,
+    "createdAt": "2026-07-20T00:00:00.000Z",
+    "variants": null,
+    "description": "Küçük kazanlarda hazırlanan, kahveye eşlik eden atıştırmalık.",
+    "details": [
+      {
+        "label": "Alerjen",
+        "value": "Gluten, süt, yumurta"
+      },
+      {
+        "label": "Saklama",
+        "value": "Serin ve kuru yerde"
+      },
+      {
+        "label": "Raf Ömrü",
+        "value": "6 ay"
+      }
+    ],
+    "story": "Bitter çikolatayı açık kavrulmuş bir filtreyle, karamelli tatları orta kavrulmuş bir espressoyla eşleştir."
+  }
+]

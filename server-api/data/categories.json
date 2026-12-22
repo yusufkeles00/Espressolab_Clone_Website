@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "kahve",
+    "name": "Kahve",
+    "parentSlug": null,
+    "description": "Çekirdek, filtre, Türk kahvesi ve kapsül seçenekleri.",
+    "image": "/images/categories/kahve.webp",
+    "productCount": 45
+  },
+  {
+    "slug": "termos-kupa",
+    "name": "Termos & Kupa",
+    "parentSlug": null,
+    "description": "Yolda ve masada kahveni sıcak tutan bardaklar.",
+    "image": "/images/categories/termos-kupa.webp",
+    "productCount": 30
+  },
+  {
+    "slug": "aksesuar",
+    "name": "Aksesuar",
+    "parentSlug": null,
+    "description": "Demleme ekipmanları, değirmenler ve hediyelikler.",
+    "image": "/images/categories/aksesuar.webp",
+    "productCount": 22
+  },
+  {
+    "slug": "caylar",
+    "name": "Çaylar",
+    "parentSlug": null,
+    "description": "Siyah çaylar ve bitki harmanları.",
+    "image": "/images/categories/caylar.webp",
+    "productCount": 10
+  },
+  {
+    "slug": "atistirmaliklar",
+    "name": "Atıştırmalıklar",
+    "parentSlug": null,
+    "description": "Kahvenin yanına çikolata, gofret ve kurabiye.",
+    "image": "/images/categories/atistirmaliklar.webp",
+    "productCount": 10
+  },
+  {
+    "slug": "cekirdek-kahve",
+    "name": "Çekirdek Kahve",
+    "parentSlug": "kahve",
+    "description": "Tek kökenli ve harman çekirdekler.",
+    "image": "/images/categories/cekirdek-kahve.webp",
+    "productCount": 24
+  },
+  {
+    "slug": "pratik-filtre-kahve",
+    "name": "Pratik Filtre Kahve",
+    "parentSlug": "kahve",
+    "description": "Tek kullanımlık, askılı filtre kahveler.",
+    "image": "/images/categories/pratik-filtre-kahve.webp",
+    "productCount": 8
+  },
+  {
+    "slug": "turk-kahvesi",
+    "name": "Türk Kahvesi",
+    "parentSlug": "kahve",
+    "description": "İnce öğütülmüş, taze kavrulmuş Türk kahveleri.",
+    "image": "/images/categories/turk-kahvesi.webp",
+    "productCount": 5
+  },
+  {
+    "slug": "kapsul-kahve",
+    "name": "Kapsül Kahve",
+    "parentSlug": "kahve",
+    "description": "Uyumlu makineler için alüminyum kapsüller.",
+    "image": "/images/categories/kapsul-kahve.webp",
+    "productCount": 8
+  },
+  {
+    "slug": "termos",
+    "name": "Termos",
+    "parentSlug": "termos-kupa",
+    "description": "Çift cidarlı çelik termoslar.",
+    "image": "/images/categories/termos.webp",
+    "productCount": 10
+  },
+  {
+    "slug": "tumbler",
+    "name": "Tumbler",
+    "parentSlug": "termos-kupa",
+    "description": "Pipetli ve kapaklı bardaklar.",
+    "image": "/images/categories/tumbler.webp",
+    "productCount": 10
+  },
+  {
+    "slug": "kupa",
+    "name": "Kupa",
+    "parentSlug": "termos-kupa",
+    "description": "Seramik ve porselen kupalar.",
+    "image": "/images/categories/kupa.webp",
+    "productCount": 10
+  },
+  {
+    "slug": "demleme-ekipmanlari",
+    "name": "Demleme Ekipmanları",
+    "parentSlug": "aksesuar",
+    "description": "Dripper, french press, moka pot ve daha fazlası.",
+    "image": "/images/categories/demleme-ekipmanlari.webp",
+    "productCount": 10
+  },
+  {
+    "slug": "degirmen",
+    "name": "Değirmen",
+    "parentSlug": "aksesuar",
+    "description": "Elle ve elektrikle çalışan kahve değirmenleri.",
+    "image": "/images/categories/degirmen.webp",
+    "productCount": 4
+  },
+  {
+    "slug": "hediyelik",
+    "name": "Hediyelik",
+    "parentSlug": "aksesuar",
+    "description": "Kahve sevenlere küçük hediyeler.",
+    "image": "/images/categories/hediyelik.webp",
+    "productCount": 8
+  },
+  {
+    "slug": "siyah-cay",
+    "name": "Siyah Çay",
+    "parentSlug": "caylar",
+    "description": "Dökme ve demlik poşet siyah çaylar.",
+    "image": "/images/categories/siyah-cay.webp",
+    "productCount": 4
+  },
+  {
+    "slug": "bitki-cayi",
+    "name": "Bitki Çayı",
+    "parentSlug": "caylar",
+    "description": "Kafeinsiz bitki ve meyve harmanları.",
+    "image": "/images/categories/bitki-cayi.webp",
+    "productCount": 6
+  },
+  {
+    "slug": "cikolata",
+    "name": "Çikolata",
+    "parentSlug": "atistirmaliklar",
+    "description": "El yapımı tablet çikolatalar.",
+    "image": "/images/categories/cikolata.webp",
+    "productCount": 5
+  },
+  {
+    "slug": "gofret-kurabiye",
+    "name": "Gofret & Kurabiye",
+    "parentSlug": "atistirmaliklar",
+    "description": "Çıtır eşlikçiler.",
+    "image": "/images/categories/gofret-kurabiye.webp",
+    "productCount": 5
+  }
+]

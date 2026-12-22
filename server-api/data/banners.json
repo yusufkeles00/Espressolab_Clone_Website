@@ -1,0 +1,86 @@
+[
+  {
+    "id": "b1",
+    "placement": "shop",
+    "eyebrow": "Kış mağazası açıldı",
+    "title": "%20 indirim fırsatı seni bekliyor",
+    "note": "Örnek kampanya, demo sepetinde geçerlidir.",
+    "couponCode": "DEMO20",
+    "image": "/images/photos/machine.jpg",
+    "background": "#0d1111",
+    "accent": "#f0c98a",
+    "to": "/kurumsal/kampanyalar/kis-indirimi"
+  },
+  {
+    "id": "b2",
+    "placement": "shop",
+    "eyebrow": "Hediye kutuları",
+    "title": "Kahve seven birine hazır hediye",
+    "note": "Kutular sipariş günü paketlenir.",
+    "couponCode": null,
+    "image": "/images/photos/gift.jpg",
+    "background": "#4a0a0f",
+    "accent": "#ffffff",
+    "to": "/alisveris/hediyelik-c"
+  },
+  {
+    "id": "b3",
+    "placement": "shop",
+    "eyebrow": "Evde demleme",
+    "title": "İlk ekipmanını seç",
+    "note": "Dripper, kettle ve terazi bir arada.",
+    "couponCode": null,
+    "image": "/images/photos/grinder.jpg",
+    "background": "#f3f1ee",
+    "accent": "#2a2f38",
+    "to": "/alisveris/demleme-ekipmanlari-c"
+  },
+  {
+    "id": "b4",
+    "placement": "shop",
+    "eyebrow": "Çaylar",
+    "title": "Kışa yakışan bitki harmanları",
+    "note": "Kafeinsiz seçenekler dahil.",
+    "couponCode": null,
+    "image": "/images/photos/teapot.jpg",
+    "background": "#1f2a22",
+    "accent": "#ffffff",
+    "to": "/alisveris/caylar-c"
+  },
+  {
+    "id": "b5",
+    "placement": "home",
+    "eyebrow": "",
+    "title": "Kışın renkleri şimdi bardağında",
+    "note": "",
+    "couponCode": null,
+    "image": "/images/photos/winter.jpg",
+    "background": "#1b1413",
+    "accent": "#ffffff",
+    "to": "/kurumsal/menu"
+  },
+  {
+    "id": "b6",
+    "placement": "home",
+    "eyebrow": "",
+    "title": "Topraktan fincana, adım adım",
+    "note": "",
+    "couponCode": null,
+    "image": "/images/photos/harvest.jpg",
+    "background": "#16301a",
+    "accent": "#ffffff",
+    "to": "/kurumsal/kahve-ve-biz"
+  },
+  {
+    "id": "b7",
+    "placement": "home",
+    "eyebrow": "",
+    "title": "Demlemeyi birlikte öğrenelim",
+    "note": "",
+    "couponCode": null,
+    "image": "/images/photos/barista.jpg",
+    "background": "#231d1a",
+    "accent": "#ffffff",
+    "to": "/kurumsal/etkinlikler"
+  }
+]

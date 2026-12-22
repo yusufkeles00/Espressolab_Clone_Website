@@ -1,0 +1,1145 @@
+[
+  {
+    "slug": "kavurma-evi-merter",
+    "name": "Kavurma Evi Merter",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "district": "Güngören",
+    "address": "Örnek Mah. Demo Cad. No: 18, Güngören / İstanbul",
+    "hours": [
+      {
+        "opens": "07:00",
+        "closes": "01:00"
+      },
+      {
+        "opens": "07:00",
+        "closes": "01:00"
+      },
+      {
+        "opens": "07:00",
+        "closes": "01:00"
+      },
+      {
+        "opens": "07:00",
+        "closes": "01:00"
+      },
+      {
+        "opens": "07:00",
+        "closes": "02:00"
+      },
+      {
+        "opens": "07:00",
+        "closes": "02:00"
+      },
+      {
+        "opens": "07:00",
+        "closes": "01:00"
+      }
+    ],
+    "lat": 41.0105,
+    "lng": 28.8986,
+    "features": [
+      "Kavurma",
+      "Atölye",
+      "Açık Otopark",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "kadikoy-rihtim",
+    "name": "Kadıköy Rıhtım",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "district": "Kadıköy",
+    "address": "Örnek Mah. Demo Cad. No: 14, Kadıköy / İstanbul",
+    "hours": [
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "00:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "00:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 40.9923,
+    "lng": 29.0232,
+    "features": [
+      "Bahçe",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "besiktas-carsi",
+    "name": "Beşiktaş Çarşı",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "district": "Beşiktaş",
+    "address": "Örnek Mah. Demo Cad. No: 14, Beşiktaş / İstanbul",
+    "hours": [
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "00:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "00:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 41.0429,
+    "lng": 29.0053,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "uskudar-sahil",
+    "name": "Üsküdar Sahil",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "district": "Üsküdar",
+    "address": "Örnek Mah. Demo Cad. No: 13, Üsküdar / İstanbul",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 41.0266,
+    "lng": 29.0128,
+    "features": [
+      "Manzara",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al"
+    ]
+  },
+  {
+    "slug": "avcilar-kampus",
+    "name": "Avcılar Kampüs",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "district": "Avcılar",
+    "address": "Örnek Mah. Demo Cad. No: 14, Avcılar / İstanbul",
+    "hours": [
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      },
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      },
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      },
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      },
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      },
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      },
+      {
+        "opens": "07:30",
+        "closes": "21:45"
+      }
+    ],
+    "lat": 40.9893,
+    "lng": 28.7228,
+    "features": [
+      "Çalışma alanı",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "kizilay",
+    "name": "Kızılay",
+    "country": "Türkiye",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Örnek Mah. Demo Cad. No: 7, Çankaya / Ankara",
+    "hours": [
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "opens": "07:30",
+        "closes": "22:30"
+      }
+    ],
+    "lat": 39.9208,
+    "lng": 32.8541,
+    "features": [
+      "Çalışma alanı",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "yedinci-cadde",
+    "name": "7. Cadde",
+    "country": "Türkiye",
+    "city": "Ankara",
+    "district": "Çankaya",
+    "address": "Örnek Mah. Demo Cad. No: 13, Çankaya / Ankara",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 39.9231,
+    "lng": 32.8216,
+    "features": [
+      "Bahçe",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "alsancak",
+    "name": "Alsancak",
+    "country": "Türkiye",
+    "city": "İzmir",
+    "district": "Konak",
+    "address": "Örnek Mah. Demo Cad. No: 8, Konak / İzmir",
+    "hours": [
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "01:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "01:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 38.4382,
+    "lng": 27.1418,
+    "features": [
+      "Bahçe",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "karsiyaka-carsi",
+    "name": "Karşıyaka Çarşı",
+    "country": "Türkiye",
+    "city": "İzmir",
+    "district": "Karşıyaka",
+    "address": "Örnek Mah. Demo Cad. No: 15, Karşıyaka / İzmir",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      }
+    ],
+    "lat": 38.4562,
+    "lng": 27.1106,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "nilufer",
+    "name": "Nilüfer",
+    "country": "Türkiye",
+    "city": "Bursa",
+    "district": "Nilüfer",
+    "address": "Örnek Mah. Demo Cad. No: 7, Nilüfer / Bursa",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 40.2138,
+    "lng": 28.9831,
+    "features": [
+      "Açık Otopark",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "lara",
+    "name": "Lara",
+    "country": "Türkiye",
+    "city": "Antalya",
+    "district": "Muratpaşa",
+    "address": "Örnek Mah. Demo Cad. No: 4, Muratpaşa / Antalya",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      }
+    ],
+    "lat": 36.8551,
+    "lng": 30.7446,
+    "features": [
+      "Bahçe",
+      "Açık Otopark",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "adalar",
+    "name": "Adalar",
+    "country": "Türkiye",
+    "city": "Eskişehir",
+    "district": "Odunpazarı",
+    "address": "Örnek Mah. Demo Cad. No: 6, Odunpazarı / Eskişehir",
+    "hours": [
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      },
+      {
+        "opens": "07:30",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 39.7711,
+    "lng": 30.5203,
+    "features": [
+      "Çalışma alanı",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "zafer",
+    "name": "Zafer",
+    "country": "Türkiye",
+    "city": "Konya",
+    "district": "Selçuklu",
+    "address": "Örnek Mah. Demo Cad. No: 5, Selçuklu / Konya",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      }
+    ],
+    "lat": 37.8787,
+    "lng": 32.4913,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "ziyapasa",
+    "name": "Ziyapaşa",
+    "country": "Türkiye",
+    "city": "Adana",
+    "district": "Seyhan",
+    "address": "Örnek Mah. Demo Cad. No: 8, Seyhan / Adana",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 37.0017,
+    "lng": 35.3213,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "trabzon-meydan",
+    "name": "Trabzon Meydan",
+    "country": "Türkiye",
+    "city": "Trabzon",
+    "district": "Ortahisar",
+    "address": "Örnek Mah. Demo Cad. No: 14, Ortahisar / Trabzon",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      }
+    ],
+    "lat": 41.005,
+    "lng": 39.7269,
+    "features": [
+      "Manzara",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al"
+    ]
+  },
+  {
+    "slug": "ibrahimli",
+    "name": "İbrahimli",
+    "country": "Türkiye",
+    "city": "Gaziantep",
+    "district": "Şehitkamil",
+    "address": "Örnek Mah. Demo Cad. No: 9, Şehitkamil / Gaziantep",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 37.0782,
+    "lng": 37.3551,
+    "features": [
+      "Açık Otopark",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "atakum-sahil",
+    "name": "Atakum Sahil",
+    "country": "Türkiye",
+    "city": "Samsun",
+    "district": "Atakum",
+    "address": "Örnek Mah. Demo Cad. No: 12, Atakum / Samsun",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 41.3305,
+    "lng": 36.2744,
+    "features": [
+      "Manzara",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al"
+    ]
+  },
+  {
+    "slug": "diclekent",
+    "name": "Diclekent",
+    "country": "Türkiye",
+    "city": "Diyarbakır",
+    "district": "Kayapınar",
+    "address": "Örnek Mah. Demo Cad. No: 9, Kayapınar / Diyarbakır",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      }
+    ],
+    "lat": 37.9361,
+    "lng": 40.1816,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "kayseri-melikgazi",
+    "name": "Melikgazi",
+    "country": "Türkiye",
+    "city": "Kayseri",
+    "district": "Melikgazi",
+    "address": "Örnek Mah. Demo Cad. No: 17, Melikgazi / Kayseri",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      {
+        "opens": "08:00",
+        "closes": "22:30"
+      }
+    ],
+    "lat": 38.7205,
+    "lng": 35.4826,
+    "features": [
+      "Açık Otopark",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "canakkale-yali",
+    "name": "Yalı",
+    "country": "Türkiye",
+    "city": "Çanakkale",
+    "district": "Merkez",
+    "address": "Örnek Mah. Demo Cad. No: 14, Merkez / Çanakkale",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 40.1503,
+    "lng": 26.4025,
+    "features": [
+      "Manzara",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al"
+    ]
+  },
+  {
+    "slug": "girne-liman",
+    "name": "Girne Liman",
+    "country": "Kıbrıs",
+    "city": "Girne",
+    "district": "Merkez",
+    "address": "Örnek Mah. Demo Cad. No: 11, Merkez / Girne",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "00:00"
+      }
+    ],
+    "lat": 35.3417,
+    "lng": 33.3192,
+    "features": [
+      "Manzara",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al"
+    ]
+  },
+  {
+    "slug": "berlin-kreuzberg",
+    "name": "Berlin Kreuzberg",
+    "country": "Almanya",
+    "city": "Berlin",
+    "district": "Kreuzberg",
+    "address": "Örnek Mah. Demo Cad. No: 16, Kreuzberg / Berlin",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "20:00"
+      }
+    ],
+    "lat": 52.4986,
+    "lng": 13.4034,
+    "features": [
+      "Çalışma alanı",
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "doha-katara",
+    "name": "Doha Katara",
+    "country": "Katar",
+    "city": "Doha",
+    "district": "Katara",
+    "address": "Örnek Mah. Demo Cad. No: 11, Katara / Doha",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 25.3596,
+    "lng": 51.5262,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  },
+  {
+    "slug": "kahire-zamalek",
+    "name": "Kahire Zamalek",
+    "country": "Mısır",
+    "city": "Kahire",
+    "district": "Zamalek",
+    "address": "Örnek Mah. Demo Cad. No: 14, Zamalek / Kahire",
+    "hours": [
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      },
+      {
+        "opens": "08:00",
+        "closes": "23:00"
+      }
+    ],
+    "lat": 30.0626,
+    "lng": 31.2197,
+    "features": [
+      "Wi-Fi"
+    ],
+    "delivery": [
+      "Gel al",
+      "Kurye ile teslimat"
+    ]
+  }
+]

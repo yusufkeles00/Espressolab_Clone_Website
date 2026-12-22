@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "lab-secki",
+    "name": "Lab Seçki",
+    "tagline": "Tek kökenli kahveler",
+    "color": "#ae0101",
+    "foundedYear": 2014,
+    "description": "Küçük partiler halinde kavrulan, hasat dönemi ve çiftliği belli tek kökenli çekirdekler.",
+    "productCount": 20
+  },
+  {
+    "slug": "kuzey-kavurma",
+    "name": "Kuzey Kavurma",
+    "tagline": "Dengeli harmanlar",
+    "color": "#1f4e6b",
+    "foundedYear": 2011,
+    "description": "Her gün içilebilecek, süte ve filtreye aynı ölçüde uyan harmanlar ve pratik demleme ürünleri.",
+    "productCount": 25
+  },
+  {
+    "slug": "moka-atolyesi",
+    "name": "Moka Atölyesi",
+    "tagline": "Evde demleme ekipmanı",
+    "color": "#2a2f38",
+    "foundedYear": 2008,
+    "description": "Evde kahve demleyenler için dayanıklı, yedek parçası bulunan ekipmanlar.",
+    "productCount": 14
+  },
+  {
+    "slug": "termoda",
+    "name": "Termoda",
+    "tagline": "Çift cidarlı çelik",
+    "color": "#0a5c4a",
+    "foundedYear": 2016,
+    "description": "Sıcağı altı, soğuğu on iki saate kadar koruyan paslanmaz çelik termos ve bardaklar.",
+    "productCount": 20
+  },
+  {
+    "slug": "yaprak-cay",
+    "name": "Yaprak Çay",
+    "tagline": "Karadeniz'den demliğe",
+    "color": "#4f7d49",
+    "foundedYear": 1998,
+    "description": "Elle toplanan siyah çaylar ve katkısız bitki harmanları.",
+    "productCount": 10
+  },
+  {
+    "slug": "kakao-evi",
+    "name": "Kakao Evi",
+    "tagline": "El yapımı çikolata",
+    "color": "#6b3f26",
+    "foundedYear": 2012,
+    "description": "Kahvenin yanına yakışan, küçük kazanlarda hazırlanan çikolata ve gofretler.",
+    "productCount": 10
+  },
+  {
+    "slug": "porselen-34",
+    "name": "Porselen 34",
+    "tagline": "Günlük seramik",
+    "color": "#c4682b",
+    "foundedYear": 2005,
+    "description": "Bulaşık makinesinde yıkanabilen, elde sırlanan kupalar.",
+    "productCount": 10
+  },
+  {
+    "slug": "kese-kagidi",
+    "name": "Kese Kâğıdı",
+    "tagline": "Kahve severlere hediyelik",
+    "color": "#7a4fa3",
+    "foundedYear": 2019,
+    "description": "Defter, çanta, mum ve küçük hediyeler.",
+    "productCount": 8
+  }
+]

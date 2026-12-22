@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "evde-filtre-kahve",
+    "title": "Evde filtre kahve için beş küçük ayar",
+    "excerpt": "Oran, su, öğütüm, sıcaklık ve zaman: her seferinde yalnızca birini değiştir.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "İyi bir filtre kahvenin sırrı pahalı ekipman değil, tekrarlanabilir bir tarif. 15 gram kahve ve 240 gram suyla başla, süreyi üç dakikaya yaklaştır."
+        ]
+      },
+      {
+        "heading": "Tadı nasıl okursun?",
+        "paragraphs": [
+          "Kahve ekşiyse öğütümü incelt, acıysa kalınlaştır. Aynı anda iki şeyi değiştirirsen hangisinin işe yaradığını bilemezsin."
+        ]
+      },
+      {
+        "heading": "Suyu küçümseme",
+        "paragraphs": [
+          "Su, fincanın büyük kısmını oluşturur. Kireçli su tatları bastırır; filtrelenmiş su çoğu evde en ucuz iyileştirmedir."
+        ]
+      },
+      {
+        "heading": "Sıcaklık ve zaman",
+        "paragraphs": [
+          "Kaynayan suyu yarım dakika beklet; açık kavrulmuş çekirdekte biraz daha sıcak, koyu kavrulmuşta biraz daha ılık su iyi sonuç verir.",
+          "İlk dökümde kahveyi yalnızca ıslat ve kabarmasını izle. Taze kahve belirgin biçimde kabarır; bu kısa bekleyiş suyun her yere eşit ulaşmasını sağlar."
+        ]
+      },
+      {
+        "heading": "Not tut",
+        "paragraphs": [
+          "Gram, süre ve tadı bir satıra yaz. Bir hafta sonra elinde kendi damak zevkine göre yazılmış bir tarif olur."
+        ]
+      }
+    ],
+    "image": "/images/photos/pour.jpg",
+    "publishedAt": "2026-12-12",
+    "readingMinutes": 4,
+    "tag": "Demleme"
+  },
+  {
+    "slug": "latte-art-ilk-adim",
+    "title": "Latte art için ilk adım: süt",
+    "excerpt": "Desenden önce doku gelir. Parlak, ıslak boya kıvamında süt hedefle.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "Buhar çubuğunu süt yüzeyinin hemen altında tut ve ilk birkaç saniye hafif bir cızırtı duy. Sonra çubuğu biraz daldır ve sütü girdap yaparak ısıt."
+        ]
+      },
+      {
+        "heading": "Ne zaman durmalı?",
+        "paragraphs": [
+          "Pota dokunamayacak kadar ısındığında dur. Büyük kabarcık kaldıysa potu tezgâha hafifçe vur ve çevir."
+        ]
+      },
+      {
+        "heading": "İlk desen: kalp",
+        "paragraphs": [
+          "Fincanı hafifçe eğ, sütü yüksekten ince bir çizgi halinde dök. Fincan yarıya gelince potu yüzeye yaklaştır; beyaz leke büyümeye başladığında bekle ve son anda çizgiyi ortadan geç.",
+          "İlk denemelerde şekil çıkmaması normaldir. Desen, köpüğün kıvamı doğru olduğunda neredeyse kendiliğinden oluşur."
+        ]
+      }
+    ],
+    "image": "/images/photos/latteart.jpg",
+    "publishedAt": "2026-12-04",
+    "readingMinutes": 3,
+    "tag": "Barista"
+  },
+  {
+    "slug": "kavurma-dereceleri",
+    "title": "Açık, orta, koyu: kavurma tadı nasıl değiştirir?",
+    "excerpt": "Aynı çekirdek, üç ayrı fincan. Farkı fırındaki birkaç dakika yaratır.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "Açık kavurma çekirdeğin geldiği yeri öne çıkarır: çiçek, meyve, canlı asidite."
+        ]
+      },
+      {
+        "heading": "Orta ve koyu",
+        "paragraphs": [
+          "Orta kavurmada karamel ve kakao belirir, asidite yumuşar. Koyu kavurmada ise kavurmanın kendi tadı baskındır."
+        ]
+      },
+      {
+        "heading": "Hangisini seçmeliyim?",
+        "paragraphs": [
+          "Filtre demliyorsan açık veya orta kavurmayla başla. Sütlü içecekler ve moka pot için orta-koyu çekirdekler daha iyi sonuç verir.",
+          "Kararsızsan aynı çekirdeğin iki farklı kavurmasını yan yana demle. Aradaki farkı okumaktan çok tatmak öğretir."
+        ]
+      }
+    ],
+    "image": "/images/photos/roaster.jpg",
+    "publishedAt": "2026-11-26",
+    "readingMinutes": 5,
+    "tag": "Kavurma"
+  },
+  {
+    "slug": "kahve-kirazindan-cekirdege",
+    "title": "Kahve kirazından çekirdeğe",
+    "excerpt": "Yıkanmış, doğal ve bal işlem arasındaki farkı tarladan anlatıyoruz.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "Kahve bir meyvenin çekirdeğidir. Meyvenin ne zaman ve nasıl ayrıldığı, fincandaki tadı doğrudan etkiler."
+        ]
+      },
+      {
+        "heading": "Üç işlem, üç karakter",
+        "paragraphs": [
+          "Yıkanmış kahveler temiz ve parlak, doğal işlenenler daha meyvemsi ve dolgundur. Bal işlem ikisinin arasındadır."
+        ]
+      },
+      {
+        "heading": "Kurutma sabır ister",
+        "paragraphs": [
+          "Meyveler ince bir tabaka halinde serilir ve düzenli aralıklarla çevrilir. Acele edilirse çekirdeğin dışı kurur, içi nemli kalır; bu da rafta beklerken tadın bozulmasına yol açar.",
+          "Kuruyan çekirdek kabuğundan ayrılır, elenir ve elle seçilir. Ancak bundan sonra çuvala girip yola çıkar."
+        ]
+      }
+    ],
+    "image": "/images/photos/cherries.jpg",
+    "publishedAt": "2026-11-15",
+    "readingMinutes": 6,
+    "tag": "Köken"
+  },
+  {
+    "slug": "kahve-nasil-saklanir",
+    "title": "Kahveyi taze tutmanın en basit yolu",
+    "excerpt": "Işık, hava, nem ve ısıdan uzak tut. Buzdolabı iyi bir fikir değil.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "Çekirdeği kendi paketinde, ağzı kapalı ve dolapta sakla. Buzdolabı koku ve nem bulaştırır."
+        ]
+      },
+      {
+        "heading": "En iyi dönem",
+        "paragraphs": [
+          "Kavrulduktan sonraki bir ile dört hafta arası çoğu filtre kahve için en iyi dönemdir."
+        ]
+      },
+      {
+        "heading": "Büyük paket mi, küçük paket mi?",
+        "paragraphs": [
+          "Günde bir fincan içiyorsan 250 gramlık paket iki haftayı rahat geçirir. Evde birkaç kişi içiyorsa 1 kiloluk paket hem ekonomik olur hem de tazeliğini yitirmeden biter.",
+          "Öğütülmüş kahve çok daha hızlı bayatlar. Değirmenin varsa çekirdek al ve yalnızca içeceğin kadarını öğüt."
+        ]
+      }
+    ],
+    "image": "/images/photos/hands.jpg",
+    "publishedAt": "2026-11-02",
+    "readingMinutes": 3,
+    "tag": "Demleme"
+  },
+  {
+    "slug": "mahalle-kafesi",
+    "title": "Bir mahalle kafesi nasıl tasarlanır?",
+    "excerpt": "Uzun masa mı, köşe koltuk mu? Oturma düzeni sohbeti belirler.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "Yeni bir mağazada ilk çizilen şey tezgâhın yeridir. Barista ile misafirin göz göze gelmesi, sırayı da sohbeti de kolaylaştırır."
+        ]
+      },
+      {
+        "heading": "Işığın payı",
+        "paragraphs": [
+          "Işığı masaların hizasına indirmek, büyük bir mekânı bile samimi gösterir."
+        ]
+      },
+      {
+        "heading": "Sesin tasarımı",
+        "paragraphs": [
+          "Sert yüzeyler sesi büyütür. Ahşap, kumaş ve bitkiler hem göze hem kulağa iyi gelir; yan masanın sohbetini duymadan oturabilmek uzun kalmanın ön koşuludur."
+        ]
+      },
+      {
+        "heading": "Her saate bir köşe",
+        "paragraphs": [
+          "Sabah hızlı kahve alanla akşam ders çalışan aynı mekânı kullanır. Yüksek tezgâh, uzun masa ve koltuk köşesi bu yüzden birlikte düşünülür."
+        ]
+      }
+    ],
+    "image": "/images/photos/shop4.jpg",
+    "publishedAt": "2026-10-21",
+    "readingMinutes": 4,
+    "tag": "Mekân"
+  },
+  {
+    "slug": "kis-caylari",
+    "title": "Kış akşamları için üç bitki çayı",
+    "excerpt": "Ihlamur, papatya ve kış harmanını doğru sürede demlemek yeterli.",
+    "sections": [
+      {
+        "heading": null,
+        "paragraphs": [
+          "Bitki çayları kaynar suya değil, bir iki dakika dinlenmiş suya konur. Beş dakika çoğu harman için yeterlidir."
+        ]
+      },
+      {
+        "heading": "Balı ne zaman eklemeli?",
+        "paragraphs": [
+          "Tatlandırmak istersen balı çay ılıyınca ekle."
+        ]
+      },
+      {
+        "heading": "Üç küçük tarif",
+        "paragraphs": [
+          "Ihlamur: bir tutam ıhlamur, bir dilim limon ve iki karanfil.",
+          "Papatya: bir tatlı kaşığı papatya ve ince bir dilim taze zencefil.",
+          "Kış harmanı: elma kurusu, tarçın çubuğu ve hibiskus. Soğuk da içilir."
+        ]
+      }
+    ],
+    "image": "/images/photos/teapot.jpg",
+    "publishedAt": "2026-10-08",
+    "readingMinutes": 2,
+    "tag": "Çay"
+  }
+]

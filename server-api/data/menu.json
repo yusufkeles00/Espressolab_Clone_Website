@@ -1,0 +1,386 @@
+[
+  {
+    "id": "turk-kahvesi",
+    "group": "sicak",
+    "name": "Türk Kahvesi",
+    "description": "Cezvede, bol köpüklü.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-turk-kahvesi.jpg"
+  },
+  {
+    "id": "espresso",
+    "group": "sicak",
+    "name": "Espresso",
+    "description": "Tek shot, yoğun gövde.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-espresso.jpg"
+  },
+  {
+    "id": "filtre-kahve",
+    "group": "sicak",
+    "name": "Filtre Kahve",
+    "description": "Günün çekirdeğiyle demlenir.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-filtre-kahve.jpg"
+  },
+  {
+    "id": "americano",
+    "group": "sicak",
+    "name": "Americano",
+    "description": "Espresso ve sıcak su.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-americano.jpg"
+  },
+  {
+    "id": "caffe-latte",
+    "group": "sicak",
+    "name": "Caffe Latte",
+    "description": "Espresso ve kadife süt.",
+    "allergens": [
+      "Süt"
+    ],
+    "traces": [],
+    "image": "/images/photos/menu-caffe-latte.jpg"
+  },
+  {
+    "id": "cappuccino",
+    "group": "sicak",
+    "name": "Cappuccino",
+    "description": "Bol köpüklü klasik.",
+    "allergens": [
+      "Süt"
+    ],
+    "traces": [],
+    "image": "/images/photos/menu-cappuccino.jpg"
+  },
+  {
+    "id": "flat-white",
+    "group": "sicak",
+    "name": "Flat White",
+    "description": "Çift shot, ince köpük.",
+    "allergens": [
+      "Süt"
+    ],
+    "traces": [],
+    "image": "/images/photos/menu-flat-white.jpg"
+  },
+  {
+    "id": "sicak-cikolata",
+    "group": "sicak",
+    "name": "Sıcak Çikolata",
+    "description": "Bitter çikolata ve süt.",
+    "allergens": [
+      "Süt",
+      "Soya"
+    ],
+    "traces": [
+      "Sert kabuklu"
+    ],
+    "image": "/images/photos/menu-sicak-cikolata.jpg"
+  },
+  {
+    "id": "cold-brew",
+    "group": "soguk",
+    "name": "Cold Brew",
+    "description": "On altı saat soğuk demleme.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-cold-brew.jpg"
+  },
+  {
+    "id": "iced-latte",
+    "group": "soguk",
+    "name": "Iced Latte",
+    "description": "Buz, süt ve espresso.",
+    "allergens": [
+      "Süt"
+    ],
+    "traces": [],
+    "image": "/images/photos/menu-iced-latte.jpg"
+  },
+  {
+    "id": "iced-americano",
+    "group": "soguk",
+    "name": "Iced Americano",
+    "description": "Buz üzerine çift shot.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-iced-americano.jpg"
+  },
+  {
+    "id": "limonata",
+    "group": "soguk",
+    "name": "Limonata",
+    "description": "Taze sıkılmış limon.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-limonata.jpg"
+  },
+  {
+    "id": "naneli-limonata",
+    "group": "soguk",
+    "name": "Naneli Limonata",
+    "description": "Limon ve taze nane.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-naneli-limonata.jpg"
+  },
+  {
+    "id": "meyveli-buzlu-cay",
+    "group": "soguk",
+    "name": "Meyveli Buzlu Çay",
+    "description": "Kırmızı meyve ve limon.",
+    "allergens": [],
+    "traces": [],
+    "image": "/images/photos/menu-meyveli-buzlu-cay.jpg"
+  },
+  {
+    "id": "tereyagli-kruvasan",
+    "group": "tuzlu",
+    "name": "Tereyağlı Kruvasan",
+    "description": "Kat kat, günlük pişer.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [],
+    "image": "/images/photos/menu-tereyagli-kruvasan.jpg"
+  },
+  {
+    "id": "kruvasan-tabagi",
+    "group": "tuzlu",
+    "name": "Kruvasan Tabağı",
+    "description": "Paylaşmalık karışık tabak.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [],
+    "image": "/images/photos/menu-kruvasan-tabagi.jpg"
+  },
+  {
+    "id": "hindi-fume-sandvic",
+    "group": "tuzlu",
+    "name": "Hindi Füme Sandviç",
+    "description": "Ekşi mayalı ekmek.",
+    "allergens": [
+      "Gluten",
+      "Süt"
+    ],
+    "traces": [
+      "Susam",
+      "Hardal"
+    ],
+    "image": "/images/photos/menu-hindi-fume-sandvic.jpg"
+  },
+  {
+    "id": "akdeniz-sandvic",
+    "group": "tuzlu",
+    "name": "Akdeniz Sandviç",
+    "description": "Domates, peynir, roka.",
+    "allergens": [
+      "Gluten",
+      "Süt"
+    ],
+    "traces": [
+      "Susam",
+      "Hardal"
+    ],
+    "image": "/images/photos/menu-akdeniz-sandvic.jpg"
+  },
+  {
+    "id": "sebzeli-sandvic",
+    "group": "tuzlu",
+    "name": "Sebzeli Sandviç",
+    "description": "Izgara sebzeler.",
+    "allergens": [
+      "Gluten"
+    ],
+    "traces": [
+      "Susam",
+      "Hardal"
+    ],
+    "image": "/images/photos/menu-sebzeli-sandvic.jpg"
+  },
+  {
+    "id": "karisik-tost",
+    "group": "tuzlu",
+    "name": "Karışık Tost",
+    "description": "Tam buğday ekmeğinde.",
+    "allergens": [
+      "Gluten",
+      "Süt"
+    ],
+    "traces": [
+      "Susam",
+      "Hardal"
+    ],
+    "image": "/images/photos/menu-karisik-tost.jpg"
+  },
+  {
+    "id": "cikolatali-pasta",
+    "group": "tatli",
+    "name": "Çikolatalı Pasta",
+    "description": "Orman meyveleriyle.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-cikolatali-pasta.jpg"
+  },
+  {
+    "id": "kahveli-pasta",
+    "group": "tatli",
+    "name": "Kahveli Pasta",
+    "description": "Kahveli krema katmanları.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-kahveli-pasta.jpg"
+  },
+  {
+    "id": "kremali-kakaolu-kek",
+    "group": "tatli",
+    "name": "Kremalı Kakaolu Kek",
+    "description": "Peynir kremasıyla.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-kremali-kakaolu-kek.jpg"
+  },
+  {
+    "id": "brownie",
+    "group": "tatli",
+    "name": "Brownie",
+    "description": "Yoğun bitter çikolata.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-brownie.jpg"
+  },
+  {
+    "id": "kurabiye",
+    "group": "tatli",
+    "name": "Damla Çikolatalı Kurabiye",
+    "description": "Dışı çıtır, içi yumuşak.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-kurabiye.jpg"
+  },
+  {
+    "id": "yulafli-kurabiye",
+    "group": "tatli",
+    "name": "Yulaflı Kurabiye",
+    "description": "Yulaf ve tarçın.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-yulafli-kurabiye.jpg"
+  },
+  {
+    "id": "frambuazli-cheesecake",
+    "group": "cheesecake",
+    "name": "Frambuazlı Cheesecake",
+    "description": "Frambuaz sosuyla.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-frambuazli-cheesecake.jpg"
+  },
+  {
+    "id": "fistikli-cheesecake",
+    "group": "cheesecake",
+    "name": "Antep Fıstıklı Cheesecake",
+    "description": "Fırınlanmış, fıstıklı.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta",
+      "Sert kabuklu"
+    ],
+    "traces": [
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-fistikli-cheesecake.jpg"
+  },
+  {
+    "id": "kurabiyeli-cheesecake",
+    "group": "cheesecake",
+    "name": "Kurabiyeli Cheesecake",
+    "description": "Kakaolu kurabiye tabanı.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-kurabiyeli-cheesecake.jpg"
+  },
+  {
+    "id": "carkifelekli-cheesecake",
+    "group": "cheesecake",
+    "name": "Çarkıfelekli Cheesecake",
+    "description": "Çarkıfelek ve frambuaz.",
+    "allergens": [
+      "Gluten",
+      "Süt",
+      "Yumurta"
+    ],
+    "traces": [
+      "Sert kabuklu",
+      "Yer fıstığı"
+    ],
+    "image": "/images/photos/menu-carkifelekli-cheesecake.jpg"
+  }
+]

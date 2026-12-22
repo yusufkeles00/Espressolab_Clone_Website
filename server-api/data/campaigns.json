@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "kis-indirimi",
+    "title": "Online mağazada %20 indirim",
+    "summary": "Sepette DEMO20 kodunu kullan, seçili kahvelerde %20 indirim kazan.",
+    "body": [
+      "Kod, sepet sayfasındaki indirim alanına yazıldığında ara toplam üzerinden uygulanır.",
+      "Başka bir kodla birleştirilemez. Bu kampanya proje demosu için hazırlanmış örnektir."
+    ],
+    "image": "/images/photos/machine.jpg",
+    "startsAt": "2026-12-15",
+    "endsAt": "2027-01-15",
+    "couponCode": "DEMO20"
+  },
+  {
+    "slug": "hediye-kutusu",
+    "title": "Hediye kutularında ücretsiz paketleme",
+    "summary": "Tüm hediye kutuları geri dönüştürülmüş kâğıtla paketlenir.",
+    "body": [
+      "Kutunun içine kısa bir not ekleyebilirsin.",
+      "Paketleme siparişin hazırlandığı gün yapılır."
+    ],
+    "image": "/images/photos/gift.jpg",
+    "startsAt": "2026-12-01",
+    "endsAt": "2026-12-31",
+    "couponCode": null
+  },
+  {
+    "slug": "demlemeye-basla",
+    "title": "Demlemeye başlama seti",
+    "summary": "İlk siparişinde ekipmanlarda geçerli DEMO10 kodu.",
+    "body": [
+      "Dripper, kettle ve teraziden oluşan başlangıç setini kendin kur.",
+      "DEMO10 kodu sepette %10 indirim uygular."
+    ],
+    "image": "/images/photos/grinder.jpg",
+    "startsAt": "2026-11-20",
+    "endsAt": "2027-02-28",
+    "couponCode": "DEMO10"
+  },
+  {
+    "slug": "cay-saati",
+    "title": "Çay saati seçkisi",
+    "summary": "Siyah çay ve bitki harmanlarını tek sayfada topladık.",
+    "body": [
+      "Kış için sıcak içecek arayanlara, kafeinsiz seçenekleri de içeren bir seçki."
+    ],
+    "image": "/images/photos/teaglass.jpg",
+    "startsAt": "2026-12-01",
+    "endsAt": "2027-03-01",
+    "couponCode": null
+  },
+  {
+    "slug": "kendi-bardagini-getir",
+    "title": "Kendi bardağını getir",
+    "summary": "Mağazaya termosunla gel, daha az atık çıkaralım.",
+    "body": [
+      "Termos ve tumbler seçkimizden bir bardak seç, her gün yeniden kullan."
+    ],
+    "image": "/images/photos/cheers.jpg",
+    "startsAt": "2026-10-01",
+    "endsAt": "2027-06-30",
+    "couponCode": null
+  }
+]

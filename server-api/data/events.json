@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "evde-demlemeye-giris",
+    "title": "Evde demlemeye giriş",
+    "summary": "V60, french press ve moka pot ile aynı çekirdeği üç kez demliyoruz.",
+    "body": [
+      "Aynı çekirdeği V60, french press ve moka pot ile arka arkaya demliyor, farkı yan yana tadıyoruz.",
+      "Atölye sonunda kendi damak zevkine uyan tarifi yazılı olarak yanında götürürsün. Ekipman ve kahve bizden."
+    ],
+    "image": "/images/photos/barista.jpg",
+    "date": "2027-01-10T14:00:00+03:00",
+    "durationMinutes": 120,
+    "storeName": "Kavurma Evi Merter",
+    "capacity": 12,
+    "price": 750
+  },
+  {
+    "slug": "latte-art-atolyesi",
+    "title": "Latte art atölyesi",
+    "summary": "Süt dokusu ve kalp deseni. Önceden deneyim gerekmez.",
+    "body": [
+      "Sütü doğru dokuya getirmeyi, fincanı tutmayı ve kalp desenini adım adım çalışıyoruz.",
+      "Her katılımcının kendi istasyonu var, bu yüzden kontenjan sekiz kişiyle sınırlı."
+    ],
+    "image": "/images/photos/cheers.jpg",
+    "date": "2027-01-17T13:00:00+03:00",
+    "durationMinutes": 150,
+    "storeName": "Kadıköy Rıhtım",
+    "capacity": 8,
+    "price": 950
+  },
+  {
+    "slug": "kavurma-turu",
+    "title": "Kavurma turu",
+    "summary": "Çiğ çekirdekten pakete giden yolu kavurma makinesinin başında izle.",
+    "body": [
+      "Çiğ çekirdeğin kavurma makinesine girişinden paketlenmesine kadar bütün aşamaları yerinde izliyoruz.",
+      "Tur sonunda o gün kavrulan kahveden birlikte tadıyoruz."
+    ],
+    "image": "/images/photos/roaster.jpg",
+    "date": "2027-01-24T11:00:00+03:00",
+    "durationMinutes": 90,
+    "storeName": "Kavurma Evi Merter",
+    "capacity": 15,
+    "price": 0
+  },
+  {
+    "slug": "afrika-kahveleri-tadimi",
+    "title": "Tadım günü: Afrika kahveleri",
+    "summary": "Etiyopya, Kenya ve Ruanda kahvelerini yan yana tadıyoruz.",
+    "body": [
+      "Etiyopya, Kenya ve Ruanda kahvelerini aynı oranla demleyip kör tadım yapıyoruz.",
+      "Tadım notu tutmayı ve asiditeyi ekşilikten ayırmayı uygulayarak öğreniyoruz."
+    ],
+    "image": "/images/photos/drying.jpg",
+    "date": "2027-02-07T15:00:00+03:00",
+    "durationMinutes": 90,
+    "storeName": "Kızılay",
+    "capacity": 14,
+    "price": 450
+  }
+]
