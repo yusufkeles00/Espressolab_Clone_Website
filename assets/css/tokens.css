@@ -1,0 +1,38 @@
+/* Tasarım değişkenleri: hedef sitenin renk, tipografi ve boşluk ölçüleri */
+:root {
+  --red: #ae0101;
+  --red-dark: #8a0000;
+  --red-soft: #fbeaea;
+  --ink: #0a0a0a;
+  --ink-2: #2a2f38;
+  --slate: #4d525a;
+  --muted: #6b7280;
+  --faint: #9ca3af;
+  --line: #e5e7eb;
+  --line-soft: #f0f0f1;
+  --surface: #ffffff;
+  --surface-2: #f7f7f7;
+  --surface-3: #f2f2f2;
+  --green: #0aa23a;
+  --orange: #f59a00;
+
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-display: 'Bebas Neue', 'Inter', sans-serif;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --radius-full: 999px;
+
+  --container: 1168px;
+  --gutter: 16px;
+  --announcement-h: 40px;
+
+  --shadow: 0 8px 28px rgb(0 0 0 / 12%);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Kırılımlar: mobil < 768, tablet 768-1023, masaüstü >= 1024 */
+@media (min-width: 768px) {
+  :root { --gutter: 16px; }
+}
