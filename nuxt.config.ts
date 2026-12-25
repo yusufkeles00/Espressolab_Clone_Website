@@ -75,6 +75,12 @@ export default defineNuxtConfig({
 
     // CSR: kullanıcıya özel içerik, SEO gerekmez
     '/alisveris/sepetim': { ssr: false },
+    '/odeme/**': { ssr: false },
+    '/hesabim': { ssr: false },
+    '/hesabim/**': { ssr: false },
+    '/giris-yap': { ssr: false },
+    '/kayit-ol': { ssr: false },
+    '/sifre-sifirla': { ssr: false },
   },
 
   nitro: {
