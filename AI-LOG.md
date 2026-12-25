@@ -66,3 +66,9 @@ sort = abc ile 400 hatası, olmayan ürün için de 404 hatası aldım.
 - **Sorun ve düzeltme:** Firebase'e bağlanınca üyelik "Beklenmeyen bir sorun oluştu" diyordu; mesaj Firebase'in asıl hata kodunu gizliyordu. Sebep, konsolda E-posta/Şifre giriş yönteminin açılmamış olmasıydı. Sık görülen ayar hataları (giriş yöntemi kapalı, hatalı `.env`, veritabanı yok) Türkçe mesaja çevrildi, tanınmayan hatalarda asıl kod gösterilir oldu ve Firestore istekleri 15 saniyede kesiliyor.
 - **Doğrulama:** Yerel modda giriş, hatalı şifre, kayıt, şifre sıfırlama, giriş modalı, yorum, adres ekleme/silme, üç adımlı ödeme, sipariş onayı, profil güncelleme ve çıkış tarayıcıda otomatik denendi. Firebase modu Yusuf'un kendi projesiyle denenecek.
 - **Benim kontrolüm:** Üye girişinde, hesap oluşturuken bir hata aldım. Sonra firestore da Eposta/Şİfre girişinin aktif olmadığını anlayıp düzelttim. Sonrasında kullanıcı ve dolaylı tüm etkileşimleri (favori, yorum, sipariş, profil) test ettim.
+
+## 11. Uyarı metni ve yeni marka adı (25.12.2026)
+- **İstem:** Her sayfanın altına demo/klon uyarısı eklenmesi ve marka adının değişmesi.
+- **Karar:** Claude, tasarımı birebir aynı ve giriş ile kart formu olan bir sitede gerçek markayla karışabilecek bu iki adı kullanmadı. Hocanın belgesi marka adı için bir şey istemiyor, logonun kopyalanmasını ise yasaklıyor. Ad **Demlab** oldu; kahve çekirdeği işareti aynı kaldı.
+- **Çıktı:** Uyarı metni `utils/site.ts` içindeki `SITE_NOTICE` sabitinden alt bilgiye, giriş ve ödeme sayfalarına geliyor. Site adı aynı dosyadaki `SITE_NAME` ile tek yerden değişti. Sipariş numaraları artık DL ile başlıyor. Yerel demo modunun tarayıcı anahtarı değiştiği için o moddaki eski kayıtlar sıfırlandı; Firebase verisi etkilenmedi.
+- **Benim kontrolüm:** Marka adı düzenlemesini yaptım son olarak.
