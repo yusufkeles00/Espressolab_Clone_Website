@@ -14,7 +14,7 @@
         <NuxtLink to="/alisveris/on-bilgilendirme-formu">Ön Bilgilendirme Formu</NuxtLink>
         <NuxtLink to="/alisveris/mesafeli-satis-sozlesmesi">Mesafeli Satış Sözleşmesi</NuxtLink>
         <NuxtLink to="/alisveris/iptal-ve-iade-sartlari">İptal ve İade Şartları</NuxtLink>
-        <span>© 2026 {{ SITE_NAME }}. Ders projesidir, ödeme alınmaz.</span>
+        <p class="checkout__notice">© 2026 {{ SITE_NAME }}. {{ SITE_NOTICE }}</p>
       </div>
     </footer>
     <ToastStack />
@@ -31,6 +31,6 @@
 .checkout__footer { padding-block: 20px; border-top: 1px solid var(--line); background: #fff; font-size: 12px; }
 .checkout__footer .container { display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .checkout__footer a:hover { color: var(--red); }
-.checkout__footer span { margin-left: auto; color: var(--muted); }
+.checkout__notice { flex-basis: 100%; color: var(--muted); line-height: 1.5; }
 @media (max-width: 767px) { .checkout__bar small { display: none; } }
 </style>

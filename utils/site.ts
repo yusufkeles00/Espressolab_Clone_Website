@@ -1,5 +1,8 @@
 /** Site kimliği tek yerde tutulur: logo, başlıklar, alt bilgi ve iletişim sayfası buradan okur. */
-export const SITE_NAME = 'Demhane'
+export const SITE_NAME = 'Demlab'
+
+/** Her sayfanın en altında görünen uyarı: alt bilgide, giriş ve ödeme sayfalarında. */
+export const SITE_NOTICE = 'Bu bir demo/clone ödev çalışmasıdır. Herhangi bir kâr amacı güdülmeden çeşitli teknikler kullanılarak klon site yapma çalışmasıdır. espressolab.com ile bağlantısı yoktur, gerçek satış yapılmaz.'
 
 export const SITE_CONTACT = {
   address: 'Örnek Mah. Demo Cad. No: 3',

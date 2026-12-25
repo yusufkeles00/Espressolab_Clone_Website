@@ -4,7 +4,7 @@
     <div class="auth__side">
       <NuxtLink to="/alisveris" class="auth__logo" aria-label="Online mağaza ana sayfası"><BaseLogo caption="Online Mağaza" /></NuxtLink>
       <main id="icerik" class="auth__main"><slot /></main>
-      <p class="auth__copy">© 2026 {{ SITE_NAME }}. Ders projesidir, gerçek satış yapılmaz.</p>
+      <p class="auth__copy">© 2026 {{ SITE_NAME }}. {{ SITE_NOTICE }}</p>
     </div>
     <div class="auth__image"><img src="/images/photos/pour.jpg" alt=""></div>
     <ToastStack />
@@ -15,7 +15,7 @@
 .auth { display: grid; min-height: 100dvh; }
 .auth__side { display: flex; flex-direction: column; padding: 24px var(--gutter); }
 .auth__main { display: flex; flex: 1; flex-direction: column; justify-content: center; width: 100%; max-width: 352px; margin: 40px auto; }
-.auth__copy { color: var(--muted); font-size: 12px; }
+.auth__copy { color: var(--muted); font-size: 12px; line-height: 1.5; }
 .auth__image { display: none; }
 @media (min-width: 1024px) {
   .auth { grid-template-columns: 1fr minmax(0, 704px); }

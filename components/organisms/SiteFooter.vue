@@ -26,7 +26,10 @@ const social = [
           <p><BaseIcon name="mail" :size="16" />{{ SITE_CONTACT.email }}</p>
         </address>
       </div>
-      <p class="footer__copy">COPYRIGHT © 2026 {{ SITE_NAME.toLocaleUpperCase('tr') }}. DERS PROJESİDİR, ESPRESSOLAB İLE BAĞLANTISI YOKTUR.</p>
+      <div class="footer__copy">
+        <p>COPYRIGHT © 2026 {{ SITE_NAME.toLocaleUpperCase('tr') }}</p>
+        <p class="footer__notice" role="note"><BaseIcon name="info" :size="16" />{{ SITE_NOTICE }}</p>
+      </div>
     </div>
     <p v-if="variant === 'shop'" class="footer__payment"><BaseIcon name="card" :size="22" />Ödeme adımı simülasyondur, kart bilgisi kaydedilmez.</p>
   </footer>
@@ -46,7 +49,9 @@ const social = [
 .footer address { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-style: normal; }
 .footer address p { display: flex; gap: 8px; }
 .footer address svg { margin-top: 2px; }
-.footer__copy { padding-block: 24px 48px; font-size: 12px; line-height: 16px; }
+.footer__copy { display: flex; flex-direction: column; gap: 12px; padding-block: 24px 48px; font-size: 12px; line-height: 16px; }
+.footer__notice { display: flex; gap: 8px; color: #4a5565; }
+.footer__notice svg { flex: none; }
 .footer__payment { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 57px; padding: 8px 16px; background: #fbfbfb; color: var(--slate); font-size: 12px; }
 @media (min-width: 1024px) {
   .footer__columns { grid-template-columns: repeat(4, 163px) 1fr; }
