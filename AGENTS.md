@@ -41,6 +41,9 @@ Bağımlılık yönü: page → organism → molecule → atom. Ters yönde impo
 - Yeni sayfa eklenince render modu `nuxt.config.ts` içindeki `routeRules`'a ve README tablosuna yazılır.
 - Veri çeken her sayfada yükleme, hata ve boş durum bulunur.
 - `.client.vue` bileşenlerinde öğeye `onMounted` yerine `watch(ref)` ile erişilir.
+- Kullanıcıya özel veri yalnızca `useBackend()` üzerinden okunur ve yazılır; sayfalar Firebase'i doğrudan import etmez. Yeni bir işlem `services/backend.ts` arayüzüne, Firebase ve yerel sürüme birlikte eklenir.
+- Firestore'a yeni yol eklenirse `firestore.rules` aynı commit'te güncellenir.
+- Kart numarası, CVC ve şifre hiçbir store'a, localStorage'a veya Firestore'a yazılmaz.
 - Tarayıcıya özgü veriler (localStorage, Firebase) hidrasyondan sonra okunur.
 
 ## Yapılmaması gerekenler

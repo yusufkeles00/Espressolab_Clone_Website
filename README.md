@@ -15,6 +15,24 @@ npm run dev   # 2. terminal: http://localhost:3000
 
 Varsayılan ayarlarla çalışır. Port veya Firebase bilgisi değişecekse `.env.example` dosyasını `.env` adıyla kopyalayıp doldur.
 
+### Firebase ve yerel demo modu
+Giriş, sepet eşitleme, adres, sipariş, favori ve yorumlar Firebase Authentication ve Firestore ile çalışır.
+
+1. Firebase konsolunda bir proje aç, **Authentication > E-posta/Şifre** girişini etkinleştir.
+2. **Firestore Database** oluştur (production mode) ve `firestore.rules` dosyasının içeriğini **Rules** sekmesine yapıştırıp yayımla.
+3. Proje ayarlarından bir web uygulaması ekle, değerleri `.env` dosyasına yaz.
+
+`.env` içinde Firebase değerleri yoksa site **yerel demo moduna** geçer: aynı ekranlar çalışır, veri yalnızca o tarayıcının localStorage alanında tutulur. Bu modda hazır bir demo hesabı vardır: `demo@example.com` / `demo1234` (bir örnek sipariş, adres ve yorum içerir). Böylece proje ek ayar yapmadan baştan sona denenebilir.
+
+| Firestore yolu | İçerik | Erişim |
+|---|---|---|
+| `users/{uid}` | Profil | Yalnızca sahibi |
+| `users/{uid}/addresses` | Adresler | Yalnızca sahibi |
+| `users/{uid}/orders` | Siparişler | Sahibi okur ve oluşturur, değiştiremez |
+| `carts/{uid}` | Kayıtlı sepet | Yalnızca sahibi |
+| `favorites/{uid}` | Favori ürünler | Yalnızca sahibi |
+| `reviews/{id}` | Ürün yorumları | Herkes okur, sahibi yazar ve siler |
+
 | Komut | İşlev |
 |---|---|
 | `npm run build` / `npm run preview` | Üretim derlemesi ve önizleme (API açık olmalı) |
@@ -26,13 +44,15 @@ Varsayılan ayarlarla çalışır. Port veya Firebase bilgisi değişecekse `.en
 ## Klasör yapısı
 ```
 components/   atoms, molecules, organisms
-layouts/      default (kurumsal), shop (mağaza)
+layouts/      default (kurumsal), shop (mağaza), auth, checkout, account
+middleware/   auth, guest, cart-not-empty
+services/     Firebase ve yerel demo bağlantısı (ortak Backend arayüzü)
 pages/        dosya tabanlı rotalar
 composables/  arayüzden ayrılmış mantık
-stores/       cart, favorites, catalog, ui
+stores/       auth, cart, checkout, favorites, catalog, ui
 types/        paylaşılan tipler
 utils/        saf yardımcılar, ikonlar, statik metinler
-plugins/      sepetin tarayıcıda saklanması, modal kapatma
+plugins/      backend bağlantısı, sepetin saklanması ve hesapla eşitlenmesi, modal kapatma
 server-api/   Express: routes, lib, data (JSON), scripts (seed, photos)
 tools/        ürün görsellerini üreten 3B sahne (çalıştırmak için gerekmez)
 ```
@@ -75,6 +95,14 @@ Mağaza haritaları Leaflet ile çizilir, harita görselleri OpenStreetMap'ten g
 | `/alisveris/kvkk` | Gizlilik | SSG | Yasal metin |
 | `/cerez-politikasi`, `/cerez-aydinlatma-metni` | Çerez metinleri | SSG | Yasal metin |
 | `/alisveris/sepetim` | Sepet | CSR | Kullanıcıya özel, SEO gerekmez |
+| `/giris-yap`, `/kayit-ol`, `/sifre-sifirla` | Kimlik | CSR | Oturum yalnızca tarayıcıda bilinir |
+| `/odeme/adres`, `/odeme/kargo`, `/odeme/odeme` | Ödeme adımları | CSR | Kullanıcıya özel, giriş gerekir |
+| `/odeme/onay/[id]` | Sipariş onayı | CSR | Kullanıcıya özel |
+| `/hesabim` | Profilim | CSR | Kullanıcıya özel |
+| `/hesabim/siparislerim`, `/[id]` | Siparişler | CSR | Kullanıcıya özel |
+| `/hesabim/adreslerim` | Adresler | CSR | Kullanıcıya özel |
+| `/hesabim/favorilerim` | Favoriler | CSR | Kullanıcıya özel |
+| `/hesabim/yorumlarim` | Yorumlar | CSR | Kullanıcıya özel |
 
 ## Express uçları
 Tümü GET, kök adres `http://localhost:3001/api`.
@@ -100,7 +128,9 @@ Tümü GET, kök adres `http://localhost:3001/api`.
 Hatalar `{ "error": { "code", "message" } }` biçiminde, 400, 404 veya 500 koduyla döner.
 
 ## Bilinen eksikler
-- Giriş, kayıt, ödeme ve hesap sayfaları ile Firebase bağlantısı 2. aşamada eklenecek.
+- Ödeme simülasyondur: kart numarası hiçbir yere kaydedilmez, siparişe yalnızca son dört hane yazılır. Stok düşülmez.
+- Şifre sıfırlama e-postası yalnızca Firebase modunda gönderilir.
+- Sipariş durumu "Hazırlanıyor" olarak kalır; durumu değiştiren bir yönetim paneli yoktur.
 - Demo kuponları (`DEMO10`, `DEMO20`) istemcide doğrulanır; gerçek bir sitede bu iş sunucuda yapılır.
 - Dil menüsündeki İngilizce seçeneği yalnızca bilgi mesajı gösterir; çeviri yoktur.
 - İletişim, franchising, kariyer ve etkinlik formları doğrulanır ama bir yere gönderilmez.
