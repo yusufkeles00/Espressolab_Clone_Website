@@ -40,6 +40,11 @@ export const icons = {
   photo: '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M16.8 7.200v.1"/>',
   cross: '<path d="m4.5 4 15 16M19 4 5 20"/>',
   play: '<rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/>',
+  box: '<path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/>',
+  logout: '<path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h10"/>',
+  star: '<path d="m12 3.5 2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/>',
+  lock: '<rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
+  edit: '<path d="M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4"/>',
   // Öğütme tipleri
   beans: '<ellipse cx="8" cy="8.5" rx="3" ry="4.5" transform="rotate(28 8 8.5)"/><path d="M10 4.5c.6 2.5-3 3.5-4 8"/><ellipse cx="16" cy="15" rx="3" ry="4.5" transform="rotate(28 16 15)"/><path d="M18 11c.6 2.5-3 3.5-4 8"/>',
   chemex: '<path d="M7 3h10l-3.5 8L18 20a1 1 0 0 1-1 1.5H7A1 1 0 0 1 6 20l4.5-9zM9 11h6M7.7 16.5h8.6"/>',
