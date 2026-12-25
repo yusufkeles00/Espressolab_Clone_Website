@@ -54,6 +54,7 @@ usePageSeo(() => ({ title: product.value?.name ?? 'Ürün', description: product
         </div>
         <p v-else role="tabpanel">{{ product.story }}</p>
       </section>
+      <ReviewSection :product="product" />
 
       <section v-if="data?.bestsellers.length" class="product__more"><SectionHeading title="Çok Satanlar" tone="ink" to="/alisveris/urunler/cok-satanlar" /><ProductCarousel :products="data.bestsellers" label="Çok satanlar" mini /></section>
       <section v-if="data?.similar.length" class="product__more"><SectionHeading title="Benzer Ürünler" tone="ink" :to="categoryPath(product.categorySlug)" /><ProductCarousel :products="data.similar" label="Benzer ürünler" mini /></section>
