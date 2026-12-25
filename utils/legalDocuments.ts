@@ -24,7 +24,7 @@ export const legalDocuments = {
   preInformation: {
     title: 'Ön Bilgilendirme Formu', description: 'Sipariş öncesi bilgilendirme.', updatedAt,
     sections: [
-      { heading: 'Satıcı bilgileri', paragraphs: ['Demhane, Örnek Mah. Demo Cad. No: 3, Güngören / İstanbul. E-posta: iletisim@example.com'] },
+      { heading: 'Satıcı bilgileri', paragraphs: ['Demlab, Örnek Mah. Demo Cad. No: 3, Güngören / İstanbul. E-posta: iletisim@example.com'] },
       { heading: 'Siparişten önce göreceklerin', paragraphs: ['Ürünün temel özellikleri, toplam fiyat, kargo ücreti ve teslimat süresi ödeme adımından önce gösterilir.'] },
       { heading: 'Şikâyet ve talepler', paragraphs: ['Sorularını iletişim sayfasındaki form üzerinden yazabilirsin.'] },
     ],

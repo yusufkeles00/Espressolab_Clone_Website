@@ -18,11 +18,11 @@ const stories = [
   { id: 'mekan', label: 'Mekânlarımız', image: photo('shop4'), text: 'Çalışmak, okumak ya da yalnızca oturmak için uzun kalabileceğin masalar kurduk. Mağazalarımızda priz de var, sessiz köşe de. Kimi şubede kavurma makinesini çalışırken izler, kimisinde atölyeye katılırsın. Acele etmene gerek yok; bardağın boşalınca kimse seni kaldırmaz.' },
 ]
 const storeSlides = [
-  { image: photo('shop2'), name: 'Demhane Kavurma Evi Merter' },
-  { image: photo('shop3'), name: 'Demhane Kadıköy Rıhtım' },
-  { image: photo('shop6'), name: 'Demhane Beşiktaş Çarşı' },
-  { image: photo('shop4'), name: 'Demhane Alsancak' },
-  { image: photo('shop1'), name: 'Demhane Kızılay' },
+  { image: photo('shop2'), name: 'Demlab Kavurma Evi Merter' },
+  { image: photo('shop3'), name: 'Demlab Kadıköy Rıhtım' },
+  { image: photo('shop6'), name: 'Demlab Beşiktaş Çarşı' },
+  { image: photo('shop4'), name: 'Demlab Alsancak' },
+  { image: photo('shop1'), name: 'Demlab Kızılay' },
 ]
 
 usePageSeo(() => ({ title: 'Topraktan fincana', description: 'Taze kavrulmuş kahveler, demleme ekipmanları ve sana yakın mağazalar.', image: photo('harvest') }))

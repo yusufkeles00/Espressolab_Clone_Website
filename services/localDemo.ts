@@ -17,7 +17,7 @@ export const demoData = {
     addresses: [{ ...address, id: 'demo-address' }],
     orders: [{
       id: 'demo-order',
-      number: 'DH00001024',
+      number: 'DL00001024',
       createdAt: '2026-12-10T14:32:00.000Z',
       status: 'delivered' as const,
       items: [

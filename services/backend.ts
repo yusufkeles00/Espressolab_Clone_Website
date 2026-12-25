@@ -53,4 +53,4 @@ export class BackendError extends Error {
 export const newestFirst = <T extends { createdAt: string }>(list: T[]): T[] =>
   [...list].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
 
-export const orderNumber = (): string => `DH${Date.now().toString().slice(-8)}`
+export const orderNumber = (): string => `DL${Date.now().toString().slice(-8)}`

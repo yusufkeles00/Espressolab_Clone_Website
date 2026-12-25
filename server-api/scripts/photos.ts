@@ -18,7 +18,7 @@ interface PhotoSource {
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 const folder = resolve(root, 'public/images/photos')
 const sources = JSON.parse(readFileSync(resolve(root, 'server-api/data/photos.json'), 'utf8')) as PhotoSource[]
-const headers = { 'User-Agent': 'demhane-student-project/1.0 (university coursework)' }
+const headers = { 'User-Agent': 'demlab-student-project/1.0 (university coursework)' }
 
 mkdirSync(folder, { recursive: true })
 const failed: string[] = []

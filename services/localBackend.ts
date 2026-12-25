@@ -9,7 +9,7 @@ import { demoAccount, demoData } from './localDemo'
  * Şifreler düz metin değil, SHA-256 özetiyle saklanır; yine de bu yalnızca bir demodur.
  */
 
-const PREFIX = 'demhane-local:'
+const PREFIX = 'demlab-local:'
 
 interface LocalAccount extends AppUser {
   passwordHash: string

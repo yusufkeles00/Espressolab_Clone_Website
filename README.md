@@ -1,4 +1,4 @@
-# Demhane
+# Demlab
 
 Web Programlama dersi dönem projesi: [espressolab.com](https://espressolab.com/) ön yüzünün Nuxt 3 ile, yalnızca eğitim amacıyla yeniden geliştirilmiş hali. Düzen, ölçüler, renkler ve sayfa yapısı hedef siteye göre kuruldu. Marka adı, logo ve metinler özgündür. Yayımlanmaz, gerçek satış yapmaz.
 

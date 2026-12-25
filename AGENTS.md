@@ -1,6 +1,6 @@
 # AGENTS.md: yapay zeka ajanı kuralları
 
-Bu depo (Demhane), Web Programlama dersinin dönem projesidir: espressolab.com ön yüzünün Nuxt 3 ile, eğitim amacıyla yeniden geliştirilmesi. Her ajan (Claude, Cursor, Copilot vb.) aşağıdaki kurallara uyar.
+Bu depo (Demlab), Web Programlama dersinin dönem projesidir: espressolab.com ön yüzünün Nuxt 3 ile, eğitim amacıyla yeniden geliştirilmesi. Her ajan (Claude, Cursor, Copilot vb.) aşağıdaki kurallara uyar.
 
 ## Teknoloji yığını
 - Nuxt 3 (3.21.x, sürüm sabit), Vue 3, TypeScript strict, Pinia
