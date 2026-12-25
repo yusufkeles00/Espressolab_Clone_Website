@@ -1,0 +1,52 @@
+rules_version = '2';
+
+// Firebase konsolu > Firestore Database > Rules sekmesine yapıştırılır.
+// Kural: herkes yalnızca kendi verisini okur ve yazar. Yorumlar herkese açık okunur.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // Profil ve alt koleksiyonları
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+
+      match /addresses/{addressId} {
+        allow read, write: if isOwner(uid);
+      }
+
+      // Sipariş oluşturulur ve okunur; sonradan değiştirilemez veya silinemez.
+      match /orders/{orderId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid)
+          && request.resource.data.items is list
+          && request.resource.data.items.size() > 0
+          && request.resource.data.status == 'preparing'
+          && request.resource.data.payment.last4.size() == 4;
+        allow update, delete: if false;
+      }
+    }
+
+    match /carts/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    match /favorites/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+
+    match /reviews/{reviewId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+        && request.resource.data.text is string
+        && request.resource.data.text.size() >= 10 && request.resource.data.text.size() <= 1000;
+      allow delete: if signedIn() && resource.data.userId == request.auth.uid;
+      allow update: if false;
+    }
+
+    // Yukarıda adı geçmeyen her yol kapalıdır.
+  }
+}
