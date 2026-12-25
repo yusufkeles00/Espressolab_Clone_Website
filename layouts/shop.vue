@@ -8,6 +8,7 @@
     <SiteFooter variant="shop" />
     <MiniCartDrawer />
     <QuickViewModal />
+    <LoginModal />
     <ToastStack />
   </div>
 </template>
