@@ -3,6 +3,7 @@ const cart = useCartStore()
 const favorites = useFavoritesStore()
 const ui = useUiStore()
 const toast = useToast()
+const auth = useAuthStore()
 /** Mobilde arama alanı büyüteçle açılır */
 const isSearchOpen = ref(false)
 </script>
@@ -15,7 +16,12 @@ const isSearchOpen = ref(false)
       <nav class="header__links" aria-label="Kullanıcı menüsü">
         <button type="button" class="header__link header__toggle" aria-label="Aramayı aç" :aria-expanded="isSearchOpen" @click="isSearchOpen = !isSearchOpen"><BaseIcon name="search" /></button>
         <NuxtLink to="/" class="header__link header__link--text"><BaseIcon name="bean" /><span>Kurumsal</span></NuxtLink>
-        <NuxtLink to="/giris-yap" class="header__link"><BaseIcon name="user" /><span>Giriş Yap / Üye Ol</span></NuxtLink>
+        <!-- Oturum bilgisi yalnızca tarayıcıda bilinir; sunucu çıktısı misafir görünümüdür. -->
+        <ClientOnly>
+          <NuxtLink v-if="auth.isSignedIn" to="/hesabim" class="header__link"><BaseIcon name="user" /><span>Hesabım</span></NuxtLink>
+          <NuxtLink v-else to="/giris-yap" class="header__link"><BaseIcon name="user" /><span>Giriş Yap / Üye Ol</span></NuxtLink>
+          <template #fallback><NuxtLink to="/giris-yap" class="header__link"><BaseIcon name="user" /><span>Giriş Yap / Üye Ol</span></NuxtLink></template>
+        </ClientOnly>
         <NuxtLink :to="categoryPath('hediyelik')" class="header__link"><BaseIcon name="gift" /><span>Hediyelik</span></NuxtLink>
         <NuxtLink to="/hesabim/favorilerim" class="header__link header__link--favorites" :aria-label="`Favorilerim, ${favorites.count} ürün`"><BaseIcon name="heart" /><BaseCounter :value="favorites.count" class="header__counter" /></NuxtLink>
         <button type="button" class="header__link" :aria-label="`Sepeti aç, ${cart.count} ürün`" @click="ui.open('mini-cart')"><BaseIcon name="cart" :size="24" /><BaseCounter :value="cart.count" class="header__counter" /></button>

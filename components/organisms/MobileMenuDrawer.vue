@@ -1,10 +1,13 @@
 <script setup lang="ts">
+import type { IconName } from '~/utils/icons'
+
 const ui = useUiStore()
-const accountLinks = [
-  { label: 'Giriş Yap / Üye Ol', to: '/giris-yap', icon: 'user' },
+const auth = useAuthStore()
+const accountLinks = computed<{ label: string; to: string; icon: IconName }[]>(() => [
+  auth.isSignedIn ? { label: 'Hesabım', to: '/hesabim', icon: 'user' } : { label: 'Giriş Yap / Üye Ol', to: '/giris-yap', icon: 'user' },
   { label: 'Favorilerim', to: '/hesabim/favorilerim', icon: 'heart' },
   { label: 'Sepetim', to: '/alisveris/sepetim', icon: 'cart' },
-] as const
+])
 const groups = [
   { title: 'Kurumsal', links: [{ label: 'ANA SAYFA', to: '/' }, ...corporateLinks] },
   { title: 'Keşfet', links: discoverLinks },
