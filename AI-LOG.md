@@ -56,3 +56,13 @@ sort = abc ile 400 hatası, olmayan ürün için de 404 hatası aldım.
 - **Ajan hatası:** Toplu metin değiştirme `brandPath` fonksiyonunu kendini çağırır hale getirdi ve ürün sayfaları 500 verdi. Tip denetimi bunu yakalamadı; sayfalar tarayıcıda açılınca bulundu.
 - **Sorun ve düzeltme:** `StoreMap.client.vue` haritayı çizmiyordu, çünkü `.client` bileşenlerde içerik `onMounted` anından sonra geliyor. Öğenin kendisi beklenerek çözüldü.
 - **Benim kontrolüm:** Bildirilen eksiklere göre tamamlamalar yapıldı. Adres kalıbı orjinal siteye göre düzenlendi.
+
+## 10. Kimlik, ödeme ve hesap sayfaları (22.12.2026)
+- **İstem:** 2. aşama: Firebase ile giriş, kayıt, şifre sıfırlama, ödeme adımları, sipariş onayı, hesap sayfaları ve ürün yorumları.
+- **Çıktı:** 13 yeni sayfa, 3 layout (auth, checkout, account), 3 middleware, auth ve checkout store'ları, `firestore.rules`. Kullanıcı verisi `services/backend.ts` arayüzünden geçiyor; Firebase ayarı yoksa aynı arayüzü tarayıcıda uygulayan yerel demo modu devreye giriyor.
+- **Karar:** Yerel mod, hocanın projeyi `.env` olmadan da çalıştırabilmesi için eklendi. Kart numarası kaydedilmiyor, siparişe yalnızca son dört hane yazılıyor.
+- **Sorun ve düzeltme:** Sepet, sunucuda çizilen sayfalarda hidrasyondan sonra okunuyordu. Yalnızca tarayıcıda çizilen ödeme sayfalarında bu bekleme middleware'den sonraya kaldığı için `cart-not-empty` sepeti boş sanıyordu. Hidrasyon yoksa sepet hemen okunur oldu.
+- **Sorun ve düzeltme:** Telefonda hesap menüsünün yatay kaydırma şeridi sayfa sütununu 839 piksele genişletiyordu; sütuna `minmax(0, 1fr)` verildi.
+- **Sorun ve düzeltme:** Firebase'e bağlanınca üyelik "Beklenmeyen bir sorun oluştu" diyordu; mesaj Firebase'in asıl hata kodunu gizliyordu. Sebep, konsolda E-posta/Şifre giriş yönteminin açılmamış olmasıydı. Sık görülen ayar hataları (giriş yöntemi kapalı, hatalı `.env`, veritabanı yok) Türkçe mesaja çevrildi, tanınmayan hatalarda asıl kod gösterilir oldu ve Firestore istekleri 15 saniyede kesiliyor.
+- **Doğrulama:** Yerel modda giriş, hatalı şifre, kayıt, şifre sıfırlama, giriş modalı, yorum, adres ekleme/silme, üç adımlı ödeme, sipariş onayı, profil güncelleme ve çıkış tarayıcıda otomatik denendi. Firebase modu Yusuf'un kendi projesiyle denenecek.
+- **Benim kontrolüm:** Üye girişinde, hesap oluşturuken bir hata aldım. Sonra firestore da Eposta/Şİfre girişinin aktif olmadığını anlayıp düzelttim. Sonrasında kullanıcı ve dolaylı tüm etkileşimleri (favori, yorum, sipariş, profil) test ettim.
